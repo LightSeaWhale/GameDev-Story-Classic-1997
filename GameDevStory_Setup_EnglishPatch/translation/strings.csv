@@ -1,0 +1,301 @@
+﻿id,file,kind,ident,offset_dec,encoding,prefix_bytes,max_chars,original,translation
+1,SETUP.EXE,font,1000,58114,utf16,2,8,ＭＳ Ｐゴシック,
+2,SETUP.EXE,message,1024,58146,utf16,2,20,初期化ﾌｧｲﾙをｺﾋﾟｰしています...,Copying setup files
+3,SETUP.EXE,message,1025,58188,utf16,2,65,実行中の他のｱﾌﾟﾘｹｰｼｮﾝとの競合が発生しました。他のｱﾌﾟﾘｹｰｼｮﾝをすべて終了し、[OK] ﾎﾞﾀﾝを選択してください。,Conflict with a running app. Close all other apps and click [OK].
+4,SETUP.EXE,message,1026,58320,utf16,2,44,SETUP.LST ﾌｧｲﾙがｺﾋﾟｰされませんでした。ｾｯﾄｱｯﾌﾟを継続できません。,SETUP.LST not copied. Setup cannot continue.
+5,SETUP.EXE,message,1027,58410,utf16,2,20,ﾄﾞﾗｲﾌﾞが読めません。:ﾄﾞﾗｲﾌﾞ,Cannot read: Drive 
+6,SETUP.EXE,message,1028,58452,utf16,2,59,ﾄﾞﾗｲﾌﾞにﾃﾞｨｽｸが正しく挿入されているか、またはﾃﾞｨｽｸが正しくﾌｫｰﾏｯﾄされているかを確認してください。,Check that the disk is inserted and formatted correctly.
+7,SETUP.EXE,message,1029,58572,utf16,2,18,次のﾌｧｲﾙがｵｰﾌﾟﾝできません:,Cannot open file:
+8,SETUP.EXE,message,1030,58610,utf16,2,28,ﾌｧｲﾙ ｺﾋﾟｰのﾊﾞｯﾌｧ用ﾒﾓﾘを確保できません。,No memory for copy buffer.
+9,SETUP.EXE,message,1031,58668,utf16,2,13,次のﾌｧｲﾙを読めません:,Cannot read:
+10,SETUP.EXE,message,1032,58696,utf16,2,15,次のﾌｧｲﾙへ書き込めません:,Cannot write:
+11,SETUP.EXE,message,1033,58728,utf16,2,23,ｾｯﾄｱｯﾌﾟ先のﾌｧｲﾙは書き込み禁止です。,Target is read-only.
+12,SETUP.EXE,message,1034,58776,utf16,2,58,ｾｯﾄｱｯﾌﾟ先のﾌｧｲﾙは、他のｱﾌﾟﾘｹｰｼｮﾝで使われています。使用中のｱﾌﾟﾘｹｰｼｮﾝを終了してください。,Target file is in use. Close the application using it.
+13,SETUP.EXE,message,1035,58894,utf16,2,29,ｾｯﾄｱｯﾌﾟ先のﾄﾞﾗｲﾌﾞの空き容量が不足しています。,Target drive is out of space.
+14,SETUP.EXE,message,1036,58954,utf16,2,22,ﾌｧｲﾙのｺﾋﾟｰ中にｴﾗｰが発生しました。,File copy error.
+15,SETUP.EXE,message,1039,59004,utf16,2,23,ﾌｧｲﾙのｺﾋﾟｰ中に共有違反が発生しました。,File sharing violation.
+16,SETUP.EXE,message,1040,59054,utf16,2,25,ﾌｧｲﾙのｺﾋﾟｰ中にﾒﾓﾘが足りなくなりました。,Out of memory in copy.
+17,SETUP.EXE,message,1041,59106,utf16,2,20,ﾃﾝﾎﾟﾗﾘ ﾌｧｲﾙが作成できません。,Can't make temp file
+18,SETUP.EXE,message,1042,59148,utf16,2,25,ｾｯﾄｱｯﾌﾟ先の既存のﾌｧｲﾙを削除できません。,Can't delete old file.
+19,SETUP.EXE,message,1043,59200,utf16,2,18,一時ﾌｧｲﾙの名前を変更できません。,Can't rename temp.
+20,SETUP.EXE,message,1044,59238,utf16,2,22,ｾｯﾄｱｯﾌﾟ元のﾌｧｲﾙが読み込めません。,Can't read the source.
+21,SETUP.EXE,message,1045,59284,utf16,2,23,ｾｯﾄｱｯﾌﾟ先のﾌｧｲﾙの属性が読めません。,Can't read attributes.
+22,SETUP.EXE,message,1046,59332,utf16,2,14,内部のｺﾋﾟｰのｴﾗｰです。,Internal error
+23,SETUP.EXE,message,1047,59362,utf16,2,20,  このﾌｧｲﾙは組み込めませんでした。,  Install failed.
+24,SETUP.EXE,message,1048,59404,utf16,2,15,次のﾌｧｲﾙへ書き込めません:,Cannot write:
+25,SETUP.EXE,message,1049,59436,utf16,2,37,ｾｯﾄｱｯﾌﾟ先のﾄﾞﾗｲﾌﾞが書き込み禁止でないことを確認してください。,Check drive isn't write-protected.
+26,SETUP.EXE,message,1050,59512,utf16,2,24,ｾｯﾄｱｯﾌﾟ情報ﾌｧｲﾙに不正な行があります。,Bad line in setup file.
+27,SETUP.EXE,message,1051,59562,utf16,2,7,ｾｸｼｮﾝ: ,Sect.: 
+28,SETUP.EXE,message,1052,59578,utf16,2,22,次のﾗﾍﾞﾙのﾃﾞｨｽｸを挿入してください:,Insert disk labeled:
+29,SETUP.EXE,message,1053,59624,utf16,2,7,'ﾃﾞｨｽｸ ,'Disk 
+30,SETUP.EXE,message,1054,59640,utf16,2,9,' ﾄﾞﾗｲﾌﾞ ,' Drive 
+31,SETUP.EXE,message,1055,59660,utf16,2,30,次のﾄﾞﾗｲﾌﾞへの接続を確認してください: ﾄﾞﾗｲﾌﾞ ,Check connection to: Drive 
+32,SETUP.EXE,message,1056,59722,utf16,2,7,ｾｯﾄｱｯﾌﾟ,Setup
+33,SETUP.EXE,message,1057,59738,utf16,2,49,ｾｯﾄｱｯﾌﾟ ﾌﾟﾛｸﾞﾗﾑを起動できません。(|1 が ｴﾗｰｺｰﾄﾞ |2 を返しました。),Cannot start Setup. (|1 returned error code |2.)
+34,SETUP.EXE,message,1058,59838,utf16,2,46,ｾｯﾄｱｯﾌﾟ情報ﾌｧｲﾙ中にｾｯﾄｱｯﾌﾟ ﾌﾟﾛｸﾞﾗﾑ本体の名前が指定されていません。,Setup program name missing in setup file.
+35,SETUP.EXE,message,1059,59932,utf16,2,61,ｾｯﾄｱｯﾌﾟは、UNCのﾊﾟｽ名からは起動できません。ﾈｯﾄﾜｰｸｼｪｱに接続後、再度ｾｯﾄｱｯﾌﾟを実行してください。,"Setup can't run from UNC. Connect to the share, then rerun."
+36,SETUP.EXE,message,1060,60056,utf16,2,26,次のﾌｧｲﾙのﾌｧｲﾙ ｻｲｽﾞを取得できません: ,Can't get file size: 
+37,SETUP.EXE,message,1061,60110,utf16,2,39,Windows ﾊﾞｰｼﾞｮﾝ ﾗｲﾌﾞﾗﾘが読み込めません。継続できません。,Can't load Windows version library.
+38,SETUP.EXE,message,1062,60190,utf16,2,18,ｾｯﾄｱｯﾌﾟは正常に終了しました。,Setup finished.
+39,SETUP.EXE,message,1063,60228,utf16,2,26,ﾃﾞｨﾚｸﾄﾘ名 '|1' が作成できませんでした。,Can't create folder '|1'.
+40,SETUP.EXE,message,1064,60282,utf16,2,19,ﾌﾞｰﾄｽﾄﾗｯﾌﾟ ｾｸｼｮﾝの先頭,Start of bootstrap
+41,SETUP.EXE,message,1065,60322,utf16,2,19,ﾌﾞｰﾄｽﾄﾗｯﾌﾟ ｾｸｼｮﾝの末尾,End of bootstrap
+42,SETUP.EXE,message,1066,60362,utf16,2,39,現在、ﾒｲﾝのｾｯﾄｱｯﾌﾟ ﾌﾟﾛｸﾞﾗﾑ '|1' を起動しています...,Starting main setup program '|1'...
+43,SETUP.EXE,message,1067,60442,utf16,2,46,SETUP.LST からﾀｲﾄﾙを読み込めません。このﾌｧｲﾙは壊れている可能性があります。,No title in SETUP.LST. File may be damaged.
+44,SETUP.EXE,message,1068,60536,utf16,2,21,ﾌｧｲﾙ '|1' の登録に失敗しました。,Can't register '|1'.
+45,SETUP.EXE,message,1069,60580,utf16,2,50,'|1' の読み込みに失敗しました。DLL もしくは EXE の登録に失敗しているおそれがあります。,Can't load '|1'. DLL/EXE may be unregistered.
+46,SETUP.EXE,message,1070,60682,utf16,2,24,ｺﾏﾝﾄﾞﾗｲﾝ引数が不正です。継続できません。,Invalid command line.
+47,SETUP.EXE,message,1071,60732,utf16,2,32,(ｾｯﾄｱｯﾌﾟを中断すると、これらのﾌｧｲﾙは削除されます。),(Abort deletes these files.)
+48,SETUP.EXE,message,1072,60798,utf16,2,37,'|1' はｾｯﾄｱｯﾌﾟに必要なﾌｧｲﾙです。無視することはできません。,'|1' is required; can't be skipped.
+49,SETUP.EXE,message,1073,60874,utf16,2,44,ﾚｼﾞｽﾄﾘの登録に失敗しました。ﾚｼﾞｽﾄﾘが壊れているか書き込みの権限がありません。,Registry write failed: damaged or no access.
+50,SETUP.EXE,message,1074,60964,utf16,2,7,スタートアップ,StartUp
+51,SETUP.EXE,message,1075,60980,utf16,2,23,予想外のｴﾗｰが発生しました。継続できません。,Unexpected error.
+52,SETUP.EXE,message,1076,61028,utf16,2,64,"このﾌﾟﾛｸﾞﾗﾑの実行には、Windows 95 もしくは, Windows NT 3.51 以上のﾊﾞｰｼﾞｮﾝが必要です。",This program requires Windows 95 or Windows NT 3.51 or later.
+53,SETUP.EXE,message,2000,61182,utf16,2,22,既に最新のﾌｧｲﾙがﾃﾞｨｽｸに存在します。,File is up to date.
+54,SETUP.EXE,message,2001,61228,utf16,2,46,ﾌｧｲﾙが見つからないか、古いﾊﾞｰｼﾞｮﾝのﾌｧｲﾙです。新しいﾌｧｲﾙをｺﾋﾟｰします。,File missing or old. Copying the new file.
+55,SETUP.EXE,message,2002,61322,utf16,2,4,ｴﾗｰ:,Err:
+56,SETUP.EXE,message,2003,61332,utf16,2,3,警告:,(!)
+57,SETUP.EXE,message,2004,61340,utf16,2,6,次の処理中:,While:
+58,SETUP.EXE,message,2005,61354,utf16,2,27,ﾛｸﾞﾌｧｲﾙ '|1' への書き込み中のｴﾗｰです。,Log file '|1' write error.
+59,SETUP.EXE,message,2006,61410,utf16,2,34,致命的なｴﾗｰ:ｲﾝｽﾄｰﾙのためのﾛｸﾞﾌｧｲﾙが作成できません。,Fatal: can't create the setup log.
+60,SETUP.EXE,message,2007,61480,utf16,2,27,このﾌｧｲﾙを変更したり、削除したりしないでください。,Do not edit or delete this.
+61,SETUP.EXE,message,2008,61536,utf16,2,40,このﾌｧｲﾙには、ｱﾌﾟﾘｹｰｼｮﾝのｾｯﾄｱｯﾌﾟに関する情報が入っています。,This file holds application setup info.
+62,SETUP.EXE,message,2009,61618,utf16,2,59,このﾌｧｲﾙの情報は、ｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨで関連ｺﾝﾎﾟｰﾈﾝﾄを自動的に削除するときに使用されます。,Used by the uninstaller to auto-remove related components.
+63,SETUP.EXE,message,2010,61738,utf16,2,51,ﾛｸﾞ ﾌｧｲﾙ '|1' の書き込み中に、予期しないｴﾗｰが発生しました。ｴﾗｰ番号は |2 です。,Unexpected error writing '|1'. Error number |2.
+64,SETUP.EXE,message,2011,61842,utf16,2,32,ﾛｸﾞ ﾌｧｲﾙ '|1' の書き込み中にﾒﾓﾘが不足しました。,Out of memory writing '|1'.
+65,SETUP.EXE,message,2012,61908,utf16,2,20,ﾕｰｻﾞｰは '|1' と応答しました。,User answered '|1'.
+66,SETUP.EXE,message,2013,61950,utf16,2,56,ｾｯﾄｱｯﾌﾟ用一時ﾌｧｲﾙを削除するためにｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨを起動しようとして失敗しました。,Couldn't start uninstaller to delete setup temp files.
+67,SETUP.EXE,message,2014,62064,utf16,2,47,ｾｯﾄｱｯﾌﾟ用一時ﾌｧｲﾙを削除するためにｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨを起動します。,Starting uninstaller to delete temp files.
+68,SETUP.EXE,message,2100,62170,utf16,2,2,OK,OK
+69,SETUP.EXE,message,2101,62176,utf16,2,5,ｷｬﾝｾﾙ,Canc.
+70,SETUP.EXE,message,2102,62188,utf16,2,2,中断,Ab
+71,SETUP.EXE,message,2103,62194,utf16,2,3,再試行,Try
+72,SETUP.EXE,message,2104,62202,utf16,2,2,無視,Ig
+73,SETUP.EXE,message,2105,62208,utf16,2,2,はい,Y
+74,SETUP.EXE,message,2106,62214,utf16,2,3,いいえ,No
+75,SETUP.EXE,message,2107,62222,utf16,2,4,(不明),N/A
+76,SETUP.EXE,message,2200,62258,utf16,2,26,ﾌｧｲﾙ '|1' の登録中にｴﾗｰが発生しました。,Error registering '|1'.
+77,SETUP.EXE,message,2201,62312,utf16,2,33,ﾌｧｲﾙ '|1' の登録中に予期していないｴﾗｰが発生しました。,Unexpected error registering '|1'
+78,SETUP.EXE,message,2202,62380,utf16,2,39,ﾌｧｲﾙ '|1' の登録のために必要な OLE の初期化ができませんでした。,OLE init failed; can't register '|1'.
+79,SETUP.EXE,message,2203,62460,utf16,2,38,ﾌｧｲﾙ '|1' の登録中に LoadLibrary() が失敗しました。,LoadLibrary() failed registering '|1'.
+80,SETUP.EXE,message,2204,62538,utf16,2,47,'|1' 中に DllRegisterServer() のｴﾝﾄﾘﾎﾟｲﾝﾄが見つかりません。,No DllRegisterServer() entry point in '|1'.
+81,SETUP.EXE,message,2205,62634,utf16,2,37,'|1' の DllRegisterServer() 関数が失敗しました。,DllRegisterServer() failed for '|1'.
+82,SETUP.EXE,message,2206,62710,utf16,2,40,RPC がｲﾝｽﾄｰﾙされていないために、ｴﾗｰが発生している可能性があります。,"RPC may be missing, causing this error."
+83,SETUP.EXE,message,2207,62792,utf16,2,51,この場合には、ｾｯﾄｱｯﾌﾟを中断し、RPC をｲﾝｽﾄｰﾙ後、再度ｾｯﾄｱｯﾌﾟを実行してください。,"If so, abort Setup, install RPC, and rerun Setup."
+84,SETUP.EXE,message,2208,62898,utf16,2,63,このﾌｧｲﾙ '|1' は、NT 専用であり、Windows 95 には必要のないﾌｧｲﾙであるためｺﾋﾟｰされませんでした。,'|1' is NT-only and not needed on Windows 95; not copied.
+85,SETUP.EXE,cstring,startup-group,47560,ansi,0,11,ｽﾀｰﾄｱｯﾌﾟ,StartUp
+86,SETUP132.EXE,message,1,159456,utf16,2,14,ｾｯﾄｱｯﾌﾟ ﾒｯｾｰｼﾞ,Setup Message
+87,SETUP132.EXE,message,100,159230,utf16,2,52,このﾎﾞﾀﾝをｸﾘｯｸすると |1 ｱﾌﾟﾘｹｰｼｮﾝが指定されたﾃﾞｨﾚｸﾄﾘにｲﾝｽﾄｰﾙされます。,Click to install |1 in the specified directory.
+88,SETUP132.EXE,message,101,159336,utf16,2,47,このﾎﾞﾀﾝをｸﾘｯｸすると、|1 ｱﾌﾟﾘｹｰｼｮﾝがｺﾝﾋﾟｭｰﾀにｲﾝｽﾄｰﾙされます。,Click to install |1 on your computer.
+89,SETUP132.EXE,message,200,159170,utf16,2,17,|1 のｾｯﾄｱｯﾌﾟを始めます。,Starting |1 Setup
+90,SETUP132.EXE,message,300,158922,utf16,2,43,|1 のﾌｧｲﾙがあるﾃﾞｨｽｸ ﾄﾞﾗｲﾌﾞまたはﾃﾞｨﾚｸﾄﾘを指定してください。,Specify the drive or directory of |1 files.
+91,SETUP132.EXE,message,301,159010,utf16,2,26,ｾｯﾄｱｯﾌﾟ先のﾃﾞｨﾚｸﾄﾘを指定してください。,Specify install directory.
+92,SETUP132.EXE,message,302,159064,utf16,2,16,ｾｯﾄｱｯﾌﾟ先ﾃﾞｨﾚｸﾄﾘ:,Install folder:
+93,SETUP132.EXE,message,303,159098,utf16,2,26,は、存在しません。このﾃﾞｨﾚｸﾄﾘを作成しますか?,does not exist. Create it?
+94,SETUP132.EXE,message,304,158830,utf16,2,9,ﾃﾞｨﾚｸﾄﾘ変更,Directory
+95,SETUP132.EXE,message,305,158850,utf16,2,9,ｾｯﾄｱｯﾌﾟ元:,Source:
+96,SETUP132.EXE,message,400,158106,utf16,2,26,必要なﾃﾞｨｽｸ容量の計算中にｴﾗｰが発生しました。,Disk space check failed.
+97,SETUP132.EXE,message,401,158160,utf16,2,20,ﾄﾞﾗｲﾌﾞが読めません。:ﾄﾞﾗｲﾌﾞ,Cannot read: Drive 
+98,SETUP132.EXE,message,402,158202,utf16,2,59,ﾄﾞﾗｲﾌﾞにﾃﾞｨｽｸが正しく挿入されているか、またはﾃﾞｨｽｸが正しくﾌｫｰﾏｯﾄされているかを確認してください。,Check that the disk is inserted and formatted correctly.
+99,SETUP132.EXE,message,403,158322,utf16,2,18,次のﾌｧｲﾙがｵｰﾌﾟﾝできません:,Cannot open file:
+100,SETUP132.EXE,message,404,158360,utf16,2,13,次のﾌｧｲﾙを読めません:,Cannot read:
+101,SETUP132.EXE,message,405,158388,utf16,2,15,次のﾌｧｲﾙへ書き込めません:,Cannot write:
+102,SETUP132.EXE,message,406,158420,utf16,2,38,ｾｯﾄｱｯﾌﾟ先のﾄﾞﾗｲﾌﾞに十分な空き容量があることを確認してください。,Check the drive has enough free space.
+103,SETUP132.EXE,message,407,158498,utf16,2,16,ﾃﾞｨﾚｸﾄﾘが作成できません:,Can't make dir:
+104,SETUP132.EXE,message,411,158538,utf16,2,14,終了します。よろしいですか?,Exit. Sure?
+105,SETUP132.EXE,message,412,158568,utf16,2,40,|1 ｾｯﾄｱｯﾌﾟは、中断されました。ｺﾋﾟｰされていないﾌｧｲﾙがあります。,|1 Setup aborted. Some files not copied.
+106,SETUP132.EXE,message,413,158650,utf16,2,44,ｾｯﾄｱｯﾌﾟを完了するには、もう一度最初から |1 ｾｯﾄｱｯﾌﾟを実行してください。,"To finish, run |1 Setup again from scratch."
+107,SETUP132.EXE,message,414,158740,utf16,2,17,ｾｯﾄｱｯﾌﾟは完了していません。,Setup incomplete.
+108,SETUP132.EXE,message,415,158776,utf16,2,25,ここで終了すると、正しくｾｯﾄｱｯﾌﾟされません。,Setup will be incomplete.
+109,SETUP132.EXE,message,416,157386,utf16,2,15,ｾｯﾄｱｯﾌﾟを終了しますか?,Exit Setup?
+110,SETUP132.EXE,message,417,157418,utf16,2,19,|1 のｾｯﾄｱｯﾌﾟが完了しました。,|1 Setup complete.
+111,SETUP132.EXE,message,418,157458,utf16,2,24,|1 ｾｯﾄｱｯﾌﾟは正常に終了しませんでした。,|1 Setup did not finish.
+112,SETUP132.EXE,message,419,157508,utf16,2,29,ﾄﾞﾗｲﾌﾞの空き容量の取得に失敗しました:ﾄﾞﾗｲﾌﾞ ,Can't get free space: Drive 
+113,SETUP132.EXE,message,420,157568,utf16,2,40,は、ｾｯﾄｱｯﾌﾟ元のﾃﾞｨﾚｸﾄﾘです。違うﾃﾞｨﾚｸﾄﾘを指定してください。,is the source directory. Choose another.
+114,SETUP132.EXE,message,421,157650,utf16,2,15,次のﾌｧｲﾙが作成できません:,Can't create:
+115,SETUP132.EXE,message,422,157682,utf16,2,38,ｾｯﾄｱｯﾌﾟ先のﾄﾞﾗｲﾌﾞが書き込み禁止ではないことを確認してください。,Check drive isn't write-protected.
+116,SETUP132.EXE,message,423,157760,utf16,2,22,次のﾗﾍﾞﾙのﾃﾞｨｽｸを挿入してください:,Insert disk labeled:
+117,SETUP132.EXE,message,424,157806,utf16,2,7,'ﾃﾞｨｽｸ ,'Disk 
+118,SETUP132.EXE,message,425,157822,utf16,2,9,' ﾄﾞﾗｲﾌﾞ ,' Drive 
+119,SETUP132.EXE,message,426,157842,utf16,2,7,ｾｸｼｮﾝ: ,Sect.: 
+120,SETUP132.EXE,message,427,157858,utf16,2,24,ｾｯﾄｱｯﾌﾟ情報ﾌｧｲﾙに不正な行があります。,Bad line in setup file.
+121,SETUP132.EXE,message,428,157908,utf16,2,13,指定されたﾃﾞｨﾚｸﾄﾘ:,Directory:
+122,SETUP132.EXE,message,429,157936,utf16,2,54,は無効か、書き込み禁止です。ﾄﾞﾗｲﾌﾞ名を含む絶対ﾊﾟｽ (例:'C:\APPS') を指定してください。,is invalid/read-only. Give a full path ('C:\APPS').
+123,SETUP132.EXE,message,430,158046,utf16,2,17,そのﾃﾞｨﾚｸﾄﾘは存在しません。,No such directory
+124,SETUP132.EXE,message,431,158082,utf16,2,11,不正なﾃﾞｨﾚｸﾄﾘ名,Invalid dir
+125,SETUP132.EXE,message,432,156390,utf16,2,23,ｾｯﾄｱｯﾌﾟ先のﾌｧｲﾙは書き込み禁止です。,Target is read-only.
+126,SETUP132.EXE,message,433,156438,utf16,2,58,ｾｯﾄｱｯﾌﾟ先のﾌｧｲﾙは、他のｱﾌﾟﾘｹｰｼｮﾝで使われています。使用中のｱﾌﾟﾘｹｰｼｮﾝを終了してください。,Target file is in use. Close the application using it.
+127,SETUP132.EXE,message,434,156556,utf16,2,36,ｾｯﾄｱｯﾌﾟ先のﾄﾞﾗｲﾌﾞに十分な容量がありません: ﾄﾞﾗｲﾌﾞ ,Not enough space on target: Drive 
+128,SETUP132.EXE,message,435,156630,utf16,2,22,ﾌｧｲﾙのｺﾋﾟｰ中にｴﾗｰが発生しました。,File copy error.
+129,SETUP132.EXE,message,436,156676,utf16,2,23,ﾌｧｲﾙのｺﾋﾟｰ中に共有違反が発生しました。,File sharing violation.
+130,SETUP132.EXE,message,437,156724,utf16,2,25,ﾌｧｲﾙのｺﾋﾟｰ中にﾒﾓﾘが足りなくなりました。,Out of memory in copy.
+131,SETUP132.EXE,message,438,156776,utf16,2,15,一時ﾌｧｲﾙを作成できません。,No temp file.
+132,SETUP132.EXE,message,439,156808,utf16,2,25,ｾｯﾄｱｯﾌﾟ先の既存のﾌｧｲﾙを削除できません。,Can't delete old file.
+133,SETUP132.EXE,message,440,156860,utf16,2,18,一時ﾌｧｲﾙの名前を変更できません。,Can't rename temp.
+134,SETUP132.EXE,message,441,156898,utf16,2,22,ｾｯﾄｱｯﾌﾟ元のﾌｧｲﾙが読み込めません。,Can't read the source.
+135,SETUP132.EXE,message,442,156944,utf16,2,23,ｾｯﾄｱｯﾌﾟ先のﾌｧｲﾙの属性が読めません。,Can't read attributes.
+136,SETUP132.EXE,message,443,156992,utf16,2,14,内部のｺﾋﾟｰのｴﾗｰです。,Internal error
+137,SETUP132.EXE,message,444,157022,utf16,2,20,  このﾌｧｲﾙは組み込めませんでした。,  Install failed.
+138,SETUP132.EXE,message,445,157064,utf16,2,30,次のﾄﾞﾗｲﾌﾞへの接続を確認してください: ﾄﾞﾗｲﾌﾞ ,Check connection to: Drive 
+139,SETUP132.EXE,message,446,157126,utf16,2,81,ﾌｧｲﾙ ｺﾋﾟｰ ｴﾗｰを無視すると、そのﾌｧｲﾙは組み込まれません。この場合、ｱﾌﾟﾘｹｰｼｮﾝが正しく動作しなくなる可能性があります。ｴﾗｰを無視しますか?,Ignoring this error skips the file and the app may not work properly. Ignore it?
+140,SETUP132.EXE,message,447,157290,utf16,2,46,'TMP' または 'TEMP' 環境変数で設定されているﾄﾞﾗｲﾌﾞが有効ではありません。,'TMP'/'TEMP' points to an invalid drive.
+141,SETUP132.EXE,message,448,155154,utf16,2,85,ｱﾌﾟﾘｹｰｼｮﾝを実行するために SYSTEM.INI の [386Enh] ｾｸｼｮﾝに 'device=vshare.386' の行の追加が必要な可能性があります。,Running the app may need 'device=vshare.386' in the [386Enh] section of SYSTEM.INI.
+142,SETUP132.EXE,message,449,155326,utf16,2,25,ﾈｯﾄﾜｰｸ ﾊﾟｽ '|1' が読み込めません。,Can't read net path '|1'.
+143,SETUP132.EXE,message,450,155378,utf16,2,38,ﾊﾟｽ名が正しく、そのﾊﾟｽに対するｱｸｾｽ権があることを確認してください。,Check the path and your access rights.
+144,SETUP132.EXE,message,451,155456,utf16,2,42,ｱﾌﾟﾘｹｰｼｮﾝ削除用のﾛｸﾞ ﾌｧｲﾙ '|1' がありません。継続できません。,Uninstall log '|1' not found.
+145,SETUP132.EXE,message,452,155542,utf16,2,22,ｺﾏﾝﾄﾞﾗｲﾝが不正です。継続できません。,Invalid command line.
+146,SETUP132.EXE,message,453,155588,utf16,2,39,ｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨ '|1' がありません。継続できません。,Uninstall utility '|1' not found.
+147,SETUP132.EXE,message,454,155668,utf16,2,15,|1 をﾏｼﾝから削除します。,Removes |1 app.
+148,SETUP132.EXE,message,455,155700,utf16,2,29,ｱﾌﾟﾘｹｰｼｮﾝ削除ﾌﾟﾛｸﾞﾗﾑの登録に失敗しました。,Uninstaller setup failed.
+149,SETUP132.EXE,message,456,155760,utf16,2,49,ｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨのﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬ ｱｲｺﾝの作成に失敗しました。,Can't create the uninstaller's program icon.
+150,SETUP132.EXE,message,457,155860,utf16,2,67,ｾｯﾄｱｯﾌﾟは既存のﾌｧｲﾙを上書きしようとしています。これにより、既存のｱﾌﾟﾘｹｰｼｮﾝのﾃﾞｰﾀが破壊される可能性があります。,Setup will overwrite files; this may damage an existing app.
+151,SETUP132.EXE,message,458,155996,utf16,2,84,既存のｱﾌﾟﾘｹｰｼｮﾝを削除しないまま、新しいﾌｧｲﾙをｾｯﾄｱｯﾌﾟすると、このｾｯﾄｱｯﾌﾟ作業および今後のｱﾌﾟﾘｹｰｼｮﾝ削除作業が失敗する可能性があります。,Installing without removing the old app may break this Setup or later uninstalls.
+152,SETUP132.EXE,message,459,156166,utf16,2,15,ｾｯﾄｱｯﾌﾟを中断しますか?,Abort Setup?
+153,SETUP132.EXE,message,460,156198,utf16,2,42,ｾｯﾄｱｯﾌﾟを再度実行して、ｱﾌﾟﾘｹｰｼｮﾝ ﾌｧｲﾙの位置を指定してください。,Rerun Setup and specify the file location.
+154,SETUP132.EXE,message,461,156284,utf16,2,7,継続しますか?,Go on?
+155,SETUP132.EXE,message,462,156300,utf16,2,26,Windows のﾚｼﾞｽﾄﾘの更新に失敗しました。,Registry update failed.
+156,SETUP132.EXE,message,463,156354,utf16,2,17,Microsoft Shared\,Microsoft Shared\
+157,SETUP132.EXE,message,465,154548,utf16,2,31,ﾌﾟﾛｸﾞﾗﾑ ｸﾞﾙｰﾌﾟ '|1' の作成に失敗しました。,Can't create group '|1'.
+158,SETUP132.EXE,message,466,154612,utf16,2,29,'|1' のﾌﾟﾛｸﾞﾗﾑ ｱｲｺﾝの作成に失敗しました。,Can't create icon for '|1'.
+159,SETUP132.EXE,message,467,154672,utf16,2,41,'|1' をｱﾌﾟﾘｹｰｼｮﾝ ﾃﾞｨﾚｸﾄﾘにｺﾋﾟｰしようとして失敗しました。,Couldn't copy '|1' to the app directory.
+160,SETUP132.EXE,message,468,154756,utf16,2,32,このﾌｧｲﾙ '|1' が見つからないため登録されませんでした。,'|1' not found; not registered.
+161,SETUP132.EXE,message,469,154822,utf16,2,50,ﾌﾟﾛｸﾞﾗﾑ '|1' は実行できませんでした。ﾒﾓﾘが足りないかﾌﾟﾛｸﾞﾗﾑが見つかりません。,Can't run '|1': low memory or program not found.
+162,SETUP132.EXE,message,470,154924,utf16,2,66,ｴﾗｰ: 'SETUP.LST' 中の '|2' ｷｰ には、ﾘﾓｰﾄ ｺﾝﾎﾟｰﾈﾝﾄ '|1' の登録情報が設定されていません。,Error: SETUP.LST key '|2' has no info for remote component '|1'.
+163,SETUP132.EXE,message,471,155058,utf16,2,14,ﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬ,Prog. Manager
+164,SETUP132.EXE,message,472,155088,utf16,2,24,'|1' 作成中に予期せぬｴﾗｰが発生しました:,Error creating '|1':
+165,SETUP132.EXE,message,500,153726,utf16,2,68,ｾｯﾄｱｯﾌﾟ先のﾃﾞｨﾚｸﾄﾘとして、適切なﾃﾞｨﾚｸﾄﾘが見つかりませんでした。ｾｯﾄｱｯﾌﾟ先のﾃﾞｨﾚｸﾄﾘを指定してください。,No suitable install directory was found. Specify one.
+166,SETUP132.EXE,message,501,153864,utf16,2,20,必要なﾃﾞｨｽｸ容量を調べています...,Checking disk space
+167,SETUP132.EXE,message,502,153906,utf16,2,23,ﾌﾟﾛｸﾞﾗﾑ ｱｲｺﾝを作成しています...,Creating icons...
+168,SETUP132.EXE,message,503,153954,utf16,2,17,ｼｽﾃﾑ設定を更新しています...,Updating system
+169,SETUP132.EXE,message,504,153990,utf16,2,33,ｱﾌﾟﾘｹｰｼｮﾝの実行可能ﾌｧｲﾙの名前を判別できませんでした。,Application EXE name unknown.
+170,SETUP132.EXE,message,505,154058,utf16,2,11,|1 ｾｯﾄｱｯﾌﾟ ,|1 Setup 
+171,SETUP132.EXE,message,506,154082,utf16,2,30,SETUP.LST ﾌｧｲﾙが壊れているか、見つかりません。,SETUP.LST damaged or missing.
+172,SETUP132.EXE,message,507,154144,utf16,2,16,予期しないｴﾗｰが発生しました。,Unexpected error
+173,SETUP132.EXE,message,508,154178,utf16,2,84,ｾｯﾄｱｯﾌﾟ ｶｽﾀﾏｲｾﾞｰｼｮﾝのｴﾗｰ: |1 用のｱｲｺﾝを作成しようとしましたが、ﾌｫﾙﾀﾞもﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬ ｸﾞﾙｰﾌﾟも存在していません。,Setup error: |1 icon can't be created; no folder or Program Manager group exists.
+174,SETUP132.EXE,message,509,154348,utf16,2,58,ｾｯﾄｱｯﾌﾟ ｴﾗｰ: 'CommitAction()' もしくは 'AbortAction()' がありません。,Setup error: 'CommitAction()' or 'AbortAction()' missing.
+175,SETUP132.EXE,message,510,154466,utf16,2,22,ﾘﾓｰﾄ ｵｰﾄﾒｰｼｮﾝ ﾏﾈｰｼﾞﾒﾝﾄ,Remote Automation Mgmt
+176,SETUP132.EXE,message,511,154512,utf16,2,15,ｵｰﾄﾒｰｼｮﾝ ﾏﾈｰｼﾞｬ,Automation Mgr
+177,SETUP132.EXE,message,512,153654,utf16,2,16,RemAuto 接続ﾏﾈｰｼﾞｬ,RemAuto Conn Mgr
+178,SETUP132.EXE,message,600,153582,utf16,2,27,ﾃﾞｨｽｸ空き容量の取得に失敗しました:ﾄﾞﾗｲﾌﾞ ,Free space error: Drive 
+179,SETUP132.EXE,message,701,153504,utf16,2,8,ﾃﾞｨﾚｸﾄﾘ:,Folder:
+180,SETUP132.EXE,message,702,153522,utf16,2,13,ﾃﾞｨﾚｸﾄﾘ変更(&C),&Change Dir
+181,SETUP132.EXE,message,703,153550,utf16,2,6,終了(&X),E&xit
+182,SETUP132.EXE,message,704,152962,utf16,2,33,ｾｯﾄｱｯﾌﾟを開始するには大きなﾎﾞﾀﾝをｸﾘｯｸしてください。,Click the big button to begin.
+183,SETUP132.EXE,message,705,153030,utf16,2,5,ｷｬﾝｾﾙ,Canc.
+184,SETUP132.EXE,message,706,153042,utf16,2,13,ｾｯﾄｱｯﾌﾟ先ﾌｧｲﾙ:,Install to:
+185,SETUP132.EXE,message,707,153070,utf16,2,13,ｾｯﾄｱｯﾌﾟ開始(&I),&Install
+186,SETUP132.EXE,message,708,153098,utf16,2,13,ﾄﾞﾗｲﾌﾞの変更(&C),&Change Drive
+187,SETUP132.EXE,message,709,153126,utf16,2,6,ﾄﾞﾗｲﾌﾞ,Drive
+188,SETUP132.EXE,message,710,153140,utf16,2,4,空き容量,Free
+189,SETUP132.EXE,message,711,153150,utf16,2,5,不足な容量,Short
+190,SETUP132.EXE,message,712,153162,utf16,2,5,必要な容量,Need
+191,SETUP132.EXE,message,713,153174,utf16,2,17,ﾃﾞｨｽｸの空き容量が足りません。,Not enough space.
+192,SETUP132.EXE,message,714,153210,utf16,2,2,OK,OK
+193,SETUP132.EXE,message,715,153216,utf16,2,11,ﾄﾞﾗｲﾌﾞ(&V):,Dri&ves:
+194,SETUP132.EXE,message,716,153240,utf16,2,12,ﾃﾞｨﾚｸﾄﾘ(&D):,&Directory:
+195,SETUP132.EXE,message,717,153266,utf16,2,9,ﾊﾟｽ名(&P):,&Path:
+196,SETUP132.EXE,message,718,153286,utf16,2,93,ｾｯﾄｱｯﾌﾟ ﾌﾟﾛｸﾞﾗﾑでは、ｼｽﾃﾑ ﾌｧｲﾙや共有ﾌｧｲﾙが使用中のとき、そのﾌｧｲﾙの追加や更新はできません。起動している他のｱﾌﾟﾘｹｰｼｮﾝを終了することをお勧めします。,Setup can't update system/shared files while in use. Please close other applications first.
+197,SETUP132.EXE,message,900,152234,utf16,2,16,ﾈｯﾄﾜｰｸ ｱﾄﾞﾚｽ(&A),Network &Address
+198,SETUP132.EXE,message,901,152268,utf16,2,17,ﾈｯﾄﾜｰｸ ﾌﾟﾛﾄｺﾙ(&P),Network &Protocol
+199,SETUP132.EXE,message,902,152304,utf16,2,6,継続(&C),&Cont.
+200,SETUP132.EXE,message,903,152318,utf16,2,14,ｾｯﾄｱｯﾌﾟの終了(&X),E&xit Setup
+201,SETUP132.EXE,message,904,152348,utf16,2,17,ﾘﾓｰﾄ OLE ｻｰﾊﾞｰの設定,Remote OLE Server
+202,SETUP132.EXE,message,905,152384,utf16,2,31,以下のﾘﾓｰﾄ ｻｰﾊﾞｰに必要な設定情報を入力してください:,Enter remote server settings:
+203,SETUP132.EXE,message,906,152448,utf16,2,40,このﾌﾟﾛﾄｺﾙ |1 (|2) はこのｺﾝﾋﾟｭｰﾀ上では有効ではありません。,Protocol |1 (|2) is invalid on this PC.
+204,SETUP132.EXE,message,907,152530,utf16,2,27,このﾌﾟﾛﾄｺﾙ '|1' ('|2') は不正です。,Bad protocol '|1' ('|2')
+205,SETUP132.EXE,message,908,152586,utf16,2,40,このｺﾝﾋﾟｭｰﾀ上で有効なﾌﾟﾛﾄｺﾙを取得中に予期せぬｴﾗｰが発生しました。,Unexpected error getting protocols.
+206,SETUP132.EXE,message,909,152668,utf16,2,45,ｾｯﾄｱｯﾌﾟ ｴﾗｰ:  SETUP.LST からﾌﾟﾛﾄｺﾙの読み込みに失敗しました。,Setup error: no protocols read in SETUP.LST.
+207,SETUP132.EXE,message,910,152760,utf16,2,39,このｱﾌﾟﾘｹｰｼｮﾝの実行に必要なﾌﾟﾛﾄｺﾙがｲﾝｽﾄｰﾙされていません。,A required protocol is not installed.
+208,SETUP132.EXE,message,911,152840,utf16,2,59,ｾｯﾄｱｯﾌﾟを正常に実行させるためには、次の中から少なくともひとつのﾌﾟﾛﾄｺﾙをｲﾝｽﾄｰﾙする必要があります: ,"To run Setup, install at least one of these protocols: "
+209,SETUP132.EXE,message,912,152058,utf16,2,68,このｱﾌﾟﾘｹｰｼｮﾝは、ﾌﾟﾛﾄｺﾙ '|2' がｲﾝｽﾄｰﾙされるまで、ﾘﾓｰﾄ ｺﾝﾎﾟｰﾈﾝﾄ '|1' にｱｸｾｽできません。,Can't reach remote component '|1' until protocol '|2' is installed.
+210,SETUP132.EXE,message,2000,160410,utf16,2,22,既に最新のﾌｧｲﾙがﾃﾞｨｽｸに存在します。,File is up to date.
+211,SETUP132.EXE,message,2001,160456,utf16,2,47,ﾌｧｲﾙが存在しないか、古いﾊﾞｰｼﾞｮﾝのﾌｧｲﾙです。新しいﾌｧｲﾙがｺﾋﾟｰされました。,File missing or old. The new file was copied.
+212,SETUP132.EXE,message,2002,160552,utf16,2,4,ｴﾗｰ:,Err:
+213,SETUP132.EXE,message,2003,160562,utf16,2,3,警告:,(!)
+214,SETUP132.EXE,message,2004,160570,utf16,2,6,次の処理中:,While:
+215,SETUP132.EXE,message,2005,160584,utf16,2,27,ﾛｸﾞﾌｧｲﾙ '|1' への書き込み中のｴﾗｰです。,Log file '|1' write error.
+216,SETUP132.EXE,message,2006,160640,utf16,2,35,致命的なｴﾗｰ: ｾｯﾄｱｯﾌﾟののﾛｸﾞ ﾌｧｲﾙを作成できません。,Fatal: can't create the setup log.
+217,SETUP132.EXE,message,2007,160712,utf16,2,27,このﾌｧｲﾙを変更したり、削除したりしないでください。,Do not edit or delete this.
+218,SETUP132.EXE,message,2008,160768,utf16,2,40,このﾌｧｲﾙには、ｱﾌﾟﾘｹｰｼｮﾝのｾｯﾄｱｯﾌﾟに関する情報が入っています。,This file holds application setup info.
+219,SETUP132.EXE,message,2009,160850,utf16,2,59,このﾌｧｲﾙの情報は、ｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨで関連ｺﾝﾎﾟｰﾈﾝﾄを自動的に削除するときに使用されます。,Used by the uninstaller to auto-remove related components.
+220,SETUP132.EXE,message,2010,160970,utf16,2,51,ﾛｸﾞ ﾌｧｲﾙ '|1' の書き込み中に、予期しないｴﾗｰが発生しました。ｴﾗｰ番号は |2 です。,Unexpected error writing '|1'. Error number |2.
+221,SETUP132.EXE,message,2011,161074,utf16,2,32,ﾛｸﾞ ﾌｧｲﾙ '|1' の書き込み中にﾒﾓﾘが不足しました。,Out of memory writing '|1'.
+222,SETUP132.EXE,message,2012,161140,utf16,2,20,ﾕｰｻﾞｰは '|1' と応答しました。,User answered '|1'.
+223,SETUP132.EXE,message,2013,161182,utf16,2,56,ｾｯﾄｱｯﾌﾟ用一時ﾌｧｲﾙを削除するためにｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨを起動しようとして失敗しました。,Couldn't start uninstaller to delete setup temp files.
+224,SETUP132.EXE,message,2014,161296,utf16,2,47,ｾｯﾄｱｯﾌﾟ用一時ﾌｧｲﾙを削除するためにｱﾌﾟﾘｹｰｼｮﾝ削除ﾕｰﾃｨﾘﾃｨを起動します。,Starting uninstaller to delete temp files.
+225,SETUP132.EXE,message,2100,160338,utf16,2,2,OK,OK
+226,SETUP132.EXE,message,2101,160344,utf16,2,5,ｷｬﾝｾﾙ,Canc.
+227,SETUP132.EXE,message,2102,160356,utf16,2,2,中断,Ab
+228,SETUP132.EXE,message,2103,160362,utf16,2,3,再試行,Try
+229,SETUP132.EXE,message,2104,160370,utf16,2,2,無視,Ig
+230,SETUP132.EXE,message,2105,160376,utf16,2,2,はい,Y
+231,SETUP132.EXE,message,2106,160382,utf16,2,3,いいえ,No
+232,SETUP132.EXE,message,2107,160390,utf16,2,4,(不明),N/A
+233,SETUP132.EXE,message,2200,159690,utf16,2,26,ﾌｧｲﾙ '|1' の登録中にｴﾗｰが発生しました。,Error registering '|1'.
+234,SETUP132.EXE,message,2201,159744,utf16,2,33,ﾌｧｲﾙ '|1' の登録中に予期していないｴﾗｰが発生しました。,Unexpected error registering '|1'
+235,SETUP132.EXE,message,2202,159812,utf16,2,39,ﾌｧｲﾙ '|1' の登録のために必要な OLE の初期化ができませんでした。,OLE init failed; can't register '|1'.
+236,SETUP132.EXE,message,2203,159892,utf16,2,38,ﾌｧｲﾙ '|1' の登録中に LoadLibrary() が失敗しました。,LoadLibrary() failed registering '|1'.
+237,SETUP132.EXE,message,2204,159970,utf16,2,47,'|1' 中に DllRegisterServer() のｴﾝﾄﾘﾎﾟｲﾝﾄが見つかりません。,No DllRegisterServer() entry point in '|1'.
+238,SETUP132.EXE,message,2205,160066,utf16,2,37,'|1' の DllRegisterServer() 関数が失敗しました。,DllRegisterServer() failed for '|1'.
+239,SETUP132.EXE,message,2206,160142,utf16,2,40,RPC がｲﾝｽﾄｰﾙされていないために、ｴﾗｰが発生している可能性があります。,"RPC may be missing, causing this error."
+240,SETUP132.EXE,message,2207,160224,utf16,2,51,この場合には、ｾｯﾄｱｯﾌﾟを中断し、RPC をｲﾝｽﾄｰﾙ後、再度ｾｯﾄｱｯﾌﾟを実行してください。,"If so, abort Setup, install RPC, and rerun Setup."
+241,SETUP132.EXE,message,2208,159514,utf16,2,63,このﾌｧｲﾙ '|1' は、NT 専用であり、Windows 95 には必要のないﾌｧｲﾙであるためｺﾋﾟｰされませんでした。,'|1' is NT-only and not needed on Windows 95; not copied.
+242,SETUP132.EXE,form_text,hidden-label,8630,sjis,2,161,このﾌﾟﾛｸﾞﾗﾑでｲﾝｽﾄｰﾙされるﾌｧｲﾙを追加、削除、変更するには、Setup.Lst 変更してください。ｲﾝｽﾄｰﾙ ﾌﾟﾛｸﾞﾗﾑをｶｽﾀﾏｲｽﾞするには、SETUP1.FRM の Form_Load ｲﾍﾞﾝﾄを変更します。,"To add, remove or change the files this program installs, edit Setup.Lst. To customize the install program, change the Form_Load event in SETUP1.FRM."
+243,SETUP132.EXE,form_text,hidden-label,8858,sjis,2,53,このﾗﾍﾞﾙはﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬとの DDE 通信に利用されます。,Used for DDE communication with Program Manager.
+244,SETUP132.EXE,code_literal,literal,59042,utf16,4,36,ｾｯﾄｱｯﾌﾟで使用する文字列ﾘｿｰｽの初期化中にｴﾗｰが発生しました。,String resource init error.
+245,SETUP132.EXE,cstring,app-title,24389,ansi,0,31,Visual Basic 4.0 ｾｯﾄｱｯﾌﾟ ﾂｰﾙｷｯﾄ,Visual Basic 4.0 Setup Toolkit
+246,ST4UNST.EXE,message,500,66810,utf16,2,33,ﾒﾓﾘが不足しています。ｱﾌﾟﾘｹｰｼｮﾝの削除を継続できません。,Out of memory. Can't continue.
+247,ST4UNST.EXE,font,550,66914,utf16,2,8,ＭＳ Ｐゴシック,
+248,ST4UNST.EXE,message,600,66966,utf16,2,5,|1 削除,|1
+249,ST4UNST.EXE,message,601,66978,utf16,2,12,ｱﾌﾟﾘｹｰｼｮﾝの削除,Uninstall
+250,ST4UNST.EXE,message,602,67004,utf16,2,44,|1 ｺﾝﾎﾟｰﾈﾝﾄを、ﾊｰﾄﾞﾃﾞｨｽｸから削除しています。しばらくお待ちください。,Removing |1 from the disk. Please wait.
+251,ST4UNST.EXE,message,603,67094,utf16,2,26,|1 とそのすべてのｺﾝﾎﾟｰﾈﾝﾄを削除しますか?,Remove |1 and components?
+252,ST4UNST.EXE,message,604,67148,utf16,2,8,削除されました。,Removed.
+253,ST4UNST.EXE,message,605,67166,utf16,2,25,ﾛｸﾞﾌｧｲﾙ '|1' がｵｰﾌﾟﾝできません。,Can't open log file '|1'.
+254,ST4UNST.EXE,message,606,67218,utf16,2,36,ﾛｸﾞﾌｧｲﾙ中の以下の行を解釈中に、予期せぬｴﾗｰが発生しましました:,Error parsing this log line:
+255,ST4UNST.EXE,message,607,67292,utf16,2,36,ﾛｸﾞﾌｧｲﾙ中の以下の行を解釈中に、予期せぬｴﾗｰが発生しましました:,Error parsing this log line:
+256,ST4UNST.EXE,message,608,67366,utf16,2,56,ﾛｸﾞﾌｧｲﾙ中の以下の行を解釈中に、予期せぬｴﾗｰが発生しましました: ﾌﾟﾛｼﾞｪｸﾄが指定されていません。,Error parsing this log line: no project specified.
+257,ST4UNST.EXE,message,609,67480,utf16,2,27,ﾛｸﾞﾌｧｲﾙ '|1' が不正です。継続できません。,Log file '|1' is invalid.
+258,ST4UNST.EXE,message,610,67536,utf16,2,48,警告: 今、中断すると、今後のｱﾌﾟﾘｹｰｼｮﾝの削除ができなくなります。本当に中断しますか? ,Warning: aborting now blocks removal. Abort?
+259,ST4UNST.EXE,message,611,67634,utf16,2,22,不正なｺﾏﾝﾄﾞﾗｲﾝです。継続できません。,Invalid command line.
+260,ST4UNST.EXE,message,613,67682,utf16,2,105,ﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬ ｱｲｺﾝ(Windows NT)かｺﾝﾄﾛｰﾙ ﾊﾟﾈﾙ ｱﾌﾟﾘｹｰｼｮﾝの追加...(Windows 95) からｱﾌﾟﾘｹｰｼｮﾝの削除用のﾌﾟﾛｸﾞﾗﾑを起動してください。,Run the uninstaller from the Program Manager icon (NT) or Add/Remove Programs (Windows 95).
+261,ST4UNST.EXE,message,650,67934,utf16,2,15,致命的なｴﾗｰが発生しました。,Fatal error.
+262,ST4UNST.EXE,message,651,67966,utf16,2,22,現在のｲﾝｽﾄｰﾙﾌｧｲﾙを削除しています。,Removing setup files.
+263,ST4UNST.EXE,message,652,68012,utf16,2,57,ﾛｸﾞﾌｧｲﾙ '|1' を削除しますか?  このﾌｧｲﾙは、ｲﾝｽﾄｰﾙﾌﾟﾛｸﾞﾗﾑのﾁｪｯｸに利用できます。,Delete log file '|1'? You can use it to check setup.
+264,ST4UNST.EXE,message,700,68158,utf16,2,19,ﾌｧｲﾙ '|1' を削除できません。,Can't delete '|1'.
+265,ST4UNST.EXE,message,701,68198,utf16,2,24,幾つかのｺﾝﾎﾟｰﾈﾝﾄを削除できませんでした。,Some items remain.
+266,ST4UNST.EXE,message,702,68248,utf16,2,20,ｱﾌﾟﾘｹｰｼｮﾝの削除を中断しました。,Uninstall aborted.
+267,ST4UNST.EXE,message,703,68290,utf16,2,22,ﾃﾞｨﾚｸﾄﾘ '|1' を削除できません。,Can't delete dir '|1'.
+268,ST4UNST.EXE,message,704,68338,utf16,2,109,ﾛｸﾞﾌｧｲﾙのﾌｫｰﾏｯﾄが不正です: ﾌｧｲﾙ '|1' はｺﾋﾟｰされましたが登録されませんでした。ﾛｸﾞﾌｧｲﾙが壊れているかもしれません。継続する場合は Ok を中断する場合は ｷｬﾝｾﾙ を押してください。,Bad log format: '|1' was copied but not registered. The log may be damaged. OK continues; Cancel aborts.
+269,ST4UNST.EXE,message,705,68558,utf16,2,38,警告: 継続すると、幾つかのｺﾝﾎﾟｰﾈﾝﾄが削除されない可能性があります。,Warning: some may not be removed.
+270,ST4UNST.EXE,message,706,68636,utf16,2,23,|1 ｵｰﾄﾒｰｼｮﾝ ｻｰﾊﾞｰを削除します,Remove |1 OLE server
+271,ST4UNST.EXE,message,707,68684,utf16,2,6,共有ﾌｧｲﾙ,Shared
+272,ST4UNST.EXE,message,801,68724,utf16,2,27,ﾌｧｲﾙ '|1' の登録情報を削除できませんでした。,Can't unregister '|1'.
+273,ST4UNST.EXE,message,802,68780,utf16,2,13,OLE の初期化ｴﾗｰです,OLE init fail
+274,ST4UNST.EXE,message,803,68808,utf16,2,15,DLL 読み込み時のｴﾗｰです,DLL load error
+275,ST4UNST.EXE,message,804,68840,utf16,2,16,DLL 登録の解除時のｴﾗｰです,DLL unreg. error
+276,ST4UNST.EXE,message,805,68874,utf16,2,30,ﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬ ｸﾞﾙｰﾌﾟの削除ｴﾗｰです。,Program group removal error.
+277,ST4UNST.EXE,message,806,68936,utf16,2,29,ﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬｰ ｱｲｺﾝの削除ｴﾗｰです。,Program icon removal error.
+278,ST4UNST.EXE,message,807,68996,utf16,2,23,ﾌﾟﾛｸﾞﾗﾑ ｸﾞﾙｰﾌﾟの削除ｴﾗｰです。,Group removal error.
+279,ST4UNST.EXE,message,808,69044,utf16,2,14,ﾘﾝｸを削除中のｴﾗｰです。,Link error.
+280,ST4UNST.EXE,message,809,69074,utf16,2,27,ﾌｧｲﾙ '|1' が存在しないため、削除できません。,'|1' not found; skipped.
+281,ST4UNST.EXE,message,810,69130,utf16,2,31,ﾌｧｲﾙ '|1' が存在しないため、登録の削除ができません。,'|1' not found; unreg failed.
+282,ST4UNST.EXE,message,811,69194,utf16,2,26,使われない共有ﾓｼﾞｭｰﾙを削除しようとしています。,Removing unused module.
+283,ST4UNST.EXE,message,812,69248,utf16,2,37,ｼｽﾃﾑ登録ﾃﾞｰﾀﾍﾞｰｽから、登録情報を削除中にｴﾗｰが発生しました。,Error removing registry entries.
+284,ST4UNST.EXE,message,813,69324,utf16,2,25,ｼｽﾃﾑ登録ﾃﾞｰﾀﾍﾞｰｽの更新に失敗しました。,Registry update failed.
+285,ST4UNST.EXE,message,900,69390,utf16,2,22,ﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬｰ ｸﾞﾙｰﾌﾟ,Program Manager group
+286,ST4UNST.EXE,message,901,69436,utf16,2,20,ﾌﾟﾛｸﾞﾗﾑ ﾏﾈｰｼﾞｬｰ ｱｲｺﾝ,Program Manager icon
+287,ST4UNST.EXE,message,902,69478,utf16,2,11,ﾌﾟﾛｸﾞﾗﾑ ﾘﾝｸ,Prog. link
+288,ST4UNST.EXE,message,903,69502,utf16,2,13,ﾌﾟﾛｸﾞﾗﾑ ﾌｫﾙﾀﾞ,Prog. folder
+289,ST4UNST.EXE,message,904,69530,utf16,2,6,登録ｴﾝﾄﾘ,RegKey
+290,ST4UNST.EXE,message,905,69544,utf16,2,7,スタートアップ,StartUp
+291,ST4UNST.EXE,dialog,dlg1000-caption,65918,utf16,0,10,共有ｺﾝﾎﾟｰﾈﾝﾄ,Shared
+292,ST4UNST.EXE,dialog,dlg1000-ctl1002,66038,utf16,0,6,保存(&K),&Keep
+293,ST4UNST.EXE,dialog,dlg1000-ctl1001,66078,utf16,0,6,削除(&R),&Del.
+294,ST4UNST.EXE,dialog,dlg1000-ctl1004,66118,utf16,0,8,全て残す(&N),Keep All
+295,ST4UNST.EXE,dialog,dlg1000-ctl1003,66162,utf16,0,8,全て削除(&A),Del &All
+296,ST4UNST.EXE,dialog,dlg1000-ctl1005,66206,utf16,0,81,これは共有ｺﾝﾎﾟｰﾈﾝﾄであり、他のｱﾌﾟﾘｹｰｼｮﾝから利用されることがあるかもしれません。このﾌｧｲﾙを削除しない場合は、[保存] をｸﾘｯｸしてください。,"This is a shared component other applications may use. To keep it, click [Keep]."
+297,ST4UNST.EXE,dialog,dlg1000-ctl1006,66394,utf16,0,75,すべての共有ｺﾝﾎﾟｰﾈﾝﾄを削除したい場合は [全て削除] を、どの共有ｺﾝﾎﾟｰﾈﾝﾄも削除したくなければ [全て残す] をｸﾘｯｸしてください。,To delete all shared files click [Del All]; to keep all click [Keep All].
+298,ST4UNST.EXE,dialog,dlg1100-caption,66626,utf16,0,12,ｱﾌﾟﾘｹｰｼｮﾝの削除,Uninstall
+299,ST4UNST.EXE,dialog,dlg1100-ctl1101,66694,utf16,0,22,初期化中....  しばらくお待ちください。,Initializing... wait.
+300,SETUP.LST,lst_title,Title,2201,cp932,0,16,ゲーム発展途上国,Game Dev Story

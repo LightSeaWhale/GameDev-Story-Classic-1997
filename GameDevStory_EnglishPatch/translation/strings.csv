@@ -1,0 +1,1180 @@
+﻿id,offset_hex,offset_dec,encoding,prefix_bytes,max_bytes,max_chars,kind,original,translation
+1,0x243C1,148417,sjis,2,16,16,form_text,ゲーム発展途上国,Game Dev Story
+2,0x247B5,149429,sjis,1,16,16,form_text,ゲーム発展途上国,Game Dev Story
+3,0x24817,149527,sjis,2,12,12,menu,メニュー(&M),&Menu
+4,0x24838,149560,sjis,2,14,14,menu,はじめから(&N),&New Game
+5,0x2485A,149594,sjis,2,8,8,menu,記録(&S),&Save
+6,0x24876,149622,sjis,2,12,12,menu,読み込み(&L),&Load
+7,0x248AE,149678,sjis,2,8,8,menu,終了(&E),&Exit
+8,0x248CC,149708,sjis,2,8,8,menu,行動(&K),&Actions
+9,0x248EB,149739,sjis,2,14,14,menu,社員を雇う(&Y),&Hire Staff
+10,0x2490F,149775,sjis,2,18,18,menu,社員を解雇する(&K),&Fire Staff
+11,0x24937,149815,sjis,2,18,18,menu,社員の机を追加(&D),Add &Desk
+12,0x2495F,149855,sjis,2,16,16,menu,開発機材購入(&I),Buy &Equipment
+13,0x24984,149892,sjis,2,20,20,menu,自動販売機を置く(&Z),&Vending Machine
+14,0x249AE,149934,sjis,2,20,20,menu,社員の意見を聞く(&L),&Listen to Staff
+15,0x249D8,149976,sjis,2,16,16,menu,ゲームの宣伝(&S),&Advertise Game
+16,0x249FB,150011,sjis,2,18,18,menu,ゲームの再出荷(&S),&Reship Game
+17,0x24A23,150051,sjis,2,14,14,menu,銀行に行く(&G),Go to &Bank
+18,0x24A45,150085,sjis,2,20,20,menu,ゲームを開発する(&G),Make a &Game
+19,0x24A6E,150126,sjis,2,18,18,menu,ビルを拡張する(&B),E&xpand Building
+20,0x24A96,150166,sjis,2,9,9,form_text,情報( &I),&Info
+21,0x24AB7,150199,sjis,2,18,18,menu,ゲームの完成度(&K),Game &Completion
+22,0x24AE0,150240,sjis,2,18,18,menu,発売したソフト(&H),&Released Games
+23,0x24B08,150280,sjis,2,18,18,menu,売り上げグラフ(&G),Sales &Graph
+24,0x24B32,150322,sjis,2,18,18,menu,出荷本数グラフ(&G),&Shipment Graph
+25,0x24B58,150360,sjis,2,18,18,menu,人気ランキング(&R),&Popularity Rank
+26,0x24B81,150401,sjis,2,16,16,menu,売り上げ詳細(&S),Sales &Details
+27,0x24BA7,150439,sjis,2,24,24,menu,ゲーム機の売上グラフ(&G),C&onsole Sales Graph
+28,0x24BD5,150485,sjis,2,22,22,menu,ゲーム機の出荷台数(&D),Console S&hipments
+29,0x24C1D,150557,sjis,2,22,22,menu,ゲーム機開発完成度(&D),Console Dev Pr&ogress
+30,0x24C4C,150604,sjis,2,14,14,menu,ウインドウ(&W),&Window
+31,0x24C73,150643,sjis,2,20,20,menu,メインウインドウ(&M),&Main Window
+32,0x24CA2,150690,sjis,2,18,18,menu,情報ウインドウ(&I),&Info Window
+33,0x24CCE,150734,sjis,2,18,18,menu,ツールボックス(&T),&Toolbox
+34,0x24CF7,150775,sjis,2,8,8,menu,設定(&S),&Setup
+35,0x24D18,150808,sjis,2,10,10,menu,効果音(&K),Sound &FX
+36,0x24D38,150840,sjis,2,10,10,menu,鳴らす(&Y),&On
+37,0x24D55,150869,sjis,2,14,14,menu,鳴らさない(&N),O&ff
+38,0x24D7A,150906,sjis,2,12,12,menu,スピード(&S),&Speed
+39,0x24D9C,150940,sjis,2,10,10,menu,はやい(&F),&Fast
+40,0x24DBA,150970,sjis,2,10,10,menu,ふつう(&D),&Normal
+41,0x24DDA,151002,sjis,2,10,10,menu,とめる(&S),S&top
+42,0x24DFD,151037,sjis,2,8,8,menu,壁紙(&M),&Backgr.
+43,0x24E1A,151066,sjis,2,8,8,menu,表示(&Y),&Show
+44,0x24E36,151094,sjis,2,10,10,menu,非表示(&N),&Hide
+45,0x24E58,151128,sjis,2,10,10,menu,ヘルプ(&H),&Help
+46,0x24E79,151161,sjis,2,10,10,menu,ヘルプ(&H),&Help
+47,0x24E9B,151195,sjis,2,14,14,menu,バージョン(&V),&Version
+48,0x2864B,165451,sjis,2,4,4,form_text,押す,Push
+49,0x2869F,165535,sjis,2,4,4,form_text,記事,News
+50,0x28A02,166402,sjis,2,6,6,form_text,閉じる,Close
+51,0x28A57,166487,sjis,2,4,4,form_text,宣伝,Ad
+52,0x28DBC,167356,sjis,2,6,6,form_text,やめる,Cancel
+53,0x28DE6,167398,sjis,2,20,20,form_text,ゲーム機の宣伝をする,Advertise a console
+54,0x28E1E,167454,sjis,2,24,24,form_text,ゲームソフトの宣伝をする,Advertise a game
+55,0x28E63,167523,sjis,2,6,6,form_text,再出荷,Reship
+56,0x291CA,168394,sjis,2,26,26,form_text,ゲームソフトの再出荷をする,Reship a game
+57,0x29208,168456,sjis,2,22,22,form_text,ゲーム機の再出荷をする,Reship a console
+58,0x29242,168514,sjis,2,6,6,form_text,やめる,Cancel
+59,0x29276,168566,sjis,2,4,4,form_text,破産,Bust
+60,0x295D8,169432,sjis,2,6,6,form_text,閉じる,Close
+61,0x2960A,169482,sjis,2,4,4,form_text,倒産,Fail
+62,0x29620,169504,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+63,0x2964D,169549,sjis,2,14,14,form_text,ゲームオーバー,Game Over
+64,0x2967F,169599,sjis,2,47,47,form_text,会社に資金が                     なくなりました,Your company has               run out of cash.
+65,0x296BE,169662,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+66,0x296EB,169707,sjis,2,10,10,form_text,はじめから,New Game
+67,0x29A71,170609,sjis,2,4,4,form_text,決定,OK
+68,0x29AC0,170688,sjis,2,4,4,form_text,名前,Name
+69,0x29AE8,170728,sjis,2,6,6,form_text,会社名,Firm
+70,0x29B12,170770,sjis,2,45,45,form_text,   あなたの名前と会社の名前を決めてください。,   Enter your name and your company name.
+71,0x29B63,170851,sjis,2,10,10,form_text,ゲーム開発,Game Dev
+72,0x29ECE,171726,sjis,2,18,18,form_text,ゲーム機を開発する,Develop a console
+73,0x29F04,171780,sjis,2,18,18,form_text,ゲームの続編を作る,Make a sequel
+74,0x29F3A,171834,sjis,2,18,18,form_text,漫画をゲーム化する,Adapt a manga
+75,0x29F70,171888,sjis,2,22,22,form_text,オリジナルゲームを作る,Make an original game
+76,0x29FAA,171946,sjis,2,6,6,form_text,やめる,Cancel
+77,0x29FDF,171999,sjis,2,6,6,form_text,新発売,New!
+78,0x2A344,172868,sjis,2,10,10,form_text,記事を読む,Read news
+79,0x2A372,172914,sjis,2,6,6,form_text,閉じる,Close
+80,0x2A46B,173163,sjis,2,14,14,form_text,漫画をゲーム化,Adapt manga
+81,0x2A7D8,174040,sjis,2,6,6,form_text,やめる,Cancel
+82,0x2A802,174082,sjis,2,4,4,form_text,決定,OK
+83,0x2A82A,174122,sjis,2,4,4,form_text,情報,Info
+84,0x2A87A,174202,sjis,2,4,4,form_text,人気,Pop.
+85,0x2A8C4,174276,sjis,2,4,4,form_text,作者,Auth
+86,0x2A90D,174349,sjis,2,4,4,form_text,題名,Name
+87,0x2A95B,174427,sjis,2,16,16,form_text,ゲーム機の再出荷,Reship Console
+88,0x2ACCA,175306,sjis,2,6,6,form_text,やめる,Cancel
+89,0x2ACF4,175348,sjis,2,4,4,form_text,決定,OK
+90,0x2AD65,175461,sjis,2,4,4,form_text,在庫,Stk.
+91,0x2AD8D,175501,sjis,2,4,4,form_text,値段,Cost
+92,0x2ADB5,175541,sjis,2,2,2,form_text,円,Y
+93,0x2ADE8,175592,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+94,0x2AE15,175637,sjis,2,35,35,form_text, 再出荷するゲーム機を選んでください, Choose a console to reship.
+95,0x2AE5B,175707,sjis,2,14,14,form_text,ゲーム機の宣伝,Console Ad
+96,0x2B1E5,176613,sjis,2,4,4,form_text,決定,OK
+97,0x2B20F,176655,sjis,2,6,6,form_text,やめる,Cancel
+98,0x2B241,176705,sjis,2,36,36,form_text,  宣伝するゲーム機を選んでください。,  Choose a console to advertise.
+99,0x2B294,176788,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+100,0x2B2C1,176833,sjis,2,2,2,form_text,円,Y
+101,0x2B2E7,176871,sjis,2,4,4,form_text,値段,Cost
+102,0x2B30F,176911,sjis,2,4,4,form_text,在庫,Stk.
+103,0x2B35B,176987,sjis,2,10,10,form_text,開発完成度,Progress
+104,0x2B702,177922,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+105,0x2B773,178035,sjis,2,6,6,form_text,大きさ,Size
+106,0x2B7BD,178109,sjis,2,8,8,form_text,処理速度,Speed
+107,0x2B809,178185,sjis,2,8,8,form_text,メディア,Media
+108,0x2B850,178256,sjis,2,14,14,form_text,ゲーム機開発中,Console in Dev
+109,0x2B883,178307,sjis,2,10,10,form_text,続編を作る,Sequel
+110,0x2BBEE,179182,sjis,2,6,6,form_text,やめる,Cancel
+111,0x2BC18,179224,sjis,2,4,4,form_text,決定,OK
+112,0x2BC67,179303,sjis,2,32,32,form_text,続編を作るソフトを選んでください,Choose a game for a sequel
+113,0x2BCA9,179369,sjis,2,4,4,form_text,値段,Cost
+114,0x2BCD1,179409,sjis,2,2,2,form_text,円,Y
+115,0x2BD04,179460,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+116,0x2BD31,179505,sjis,2,8,8,form_text,ジャンル,Genre
+117,0x2BD7A,179578,sjis,2,4,4,form_text,機種,Sys.
+118,0x2BDC3,179651,sjis,2,16,16,form_text,ゲームソフト開発,Game Development
+119,0x2C156,180566,sjis,2,8,8,form_text,開発開始,Start
+120,0x2C180,180608,sjis,2,4,4,form_text,機種,Sys.
+121,0x2C302,180994,sjis,2,4,4,form_text,試験,Test
+122,0x2C660,181856,sjis,2,4,4,form_text,人格,Type
+123,0x2C687,181895,sjis,2,12,12,form_text,不真面目な人,Slacker
+124,0x2C6B6,181942,sjis,2,10,10,form_text,頭がいい人,Smart
+125,0x2C6E3,181987,sjis,2,8,8,form_text,面白い人,Funny
+126,0x2C70E,182030,sjis,2,10,10,form_text,まじめな人,Serious
+127,0x2C73D,182077,sjis,2,4,4,form_text,学歴,Edu.
+128,0x2C764,182116,sjis,2,12,12,form_text,中学卒業以上,Jr. High+
+129,0x2C793,182163,sjis,2,12,12,form_text,高校卒業以上,High Sch.+
+130,0x2C7C2,182210,sjis,2,12,12,form_text,大学卒業以上,College+
+131,0x2C7F1,182257,sjis,2,14,14,form_text,大学院卒業以上,Grad School+
+132,0x2C826,182310,sjis,2,6,6,form_text,やめる,Cancel
+133,0x2C850,182352,sjis,2,4,4,form_text,募集,Hire
+134,0x2C883,182403,sjis,2,18,18,form_text,ゲームソフトの宣伝,Game Ad
+135,0x2CBF2,183282,sjis,2,6,6,form_text,やめる,Cancel
+136,0x2CC1C,183324,sjis,2,4,4,form_text,決定,OK
+137,0x2CC8D,183437,sjis,2,4,4,form_text,在庫,Stk.
+138,0x2CCB5,183477,sjis,2,4,4,form_text,値段,Cost
+139,0x2CCDD,183517,sjis,2,2,2,form_text,円,Y
+140,0x2CD10,183568,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+141,0x2CD3D,183613,sjis,2,34,34,form_text,  宣伝するソフトを選んでください。,  Choose a game to advertise.
+142,0x2CD81,183681,sjis,2,8,8,form_text,ジャンル,Genre
+143,0x2CDCA,183754,sjis,2,4,4,form_text,機種,Sys.
+144,0x2CE12,183826,sjis,2,8,8,form_text,借金返済,Repay
+145,0x2D178,184696,sjis,2,8,8,form_text,返済する,Repay
+146,0x2D1AE,184750,sjis,2,2,2,form_text,円,Y
+147,0x2D1FD,184829,sjis,2,8,8,form_text,残り資金,Balance
+148,0x2D299,184985,sjis,2,2,2,form_text,円,Y
+149,0x2D2BF,185023,sjis,2,8,8,form_text,返済金額,Amount
+150,0x2D2ED,185069,sjis,2,2,2,form_text,円,Y
+151,0x2D33C,185148,sjis,2,4,4,form_text,資金,Cash
+152,0x2D364,185188,sjis,2,24,24,form_text,借金の返済期限がきました,Loan repayment is due.
+153,0x2D3A3,185251,sjis,2,20,20,form_text,ゲームソフトの再出荷,Reship Game
+154,0x2D731,186161,sjis,2,4,4,form_text,決定,OK
+155,0x2D75B,186203,sjis,2,6,6,form_text,やめる,Cancel
+156,0x2D7AF,186287,sjis,2,4,4,form_text,在庫,Stk.
+157,0x2D7F4,186356,sjis,2,4,4,form_text,機種,Sys.
+158,0x2D83B,186427,sjis,2,8,8,form_text,ジャンル,Genre
+159,0x2D874,186484,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+160,0x2D8A1,186529,sjis,2,2,2,form_text,円,Y
+161,0x2D8C7,186567,sjis,2,4,4,form_text,値段,Cost
+162,0x2D8EF,186607,sjis,2,36,36,form_text,  再出荷するソフトを選んでください。,  Choose a game to reship.
+163,0x2D937,186679,sjis,2,8,8,form_text,借金する,Borrow
+164,0x2DC9C,187548,sjis,2,6,6,form_text,やめる,Cancel
+165,0x2DCC6,187590,sjis,2,4,4,form_text,決定,OK
+166,0x2DD37,187703,sjis,2,8,8,form_text,返済期限,Due Date
+167,0x2DD8D,187789,sjis,2,2,2,form_text,円,Y
+168,0x2DDB6,187830,sjis,2,8,8,form_text,返済金額,Amount
+169,0x2DDE2,187874,sjis,2,2,2,form_text,円,Y
+170,0x2DE08,187912,sjis,2,8,8,form_text,借金金額,Loan Amt
+171,0x2DE34,187956,sjis,2,2,2,form_text,円,Y
+172,0x2DE82,188034,sjis,2,12,12,form_text,借金可能金額,Can Borrow
+173,0x2DEDC,188124,sjis,2,2,2,form_text,円,Y
+174,0x2DF05,188165,sjis,2,4,4,form_text,資金,Cash
+175,0x2DF2F,188207,sjis,2,14,14,form_text,発売したソフト,Released Games
+176,0x2E3BF,189375,sjis,2,8,8,form_text,在庫本数,Stock
+177,0x2E3F2,189426,sjis,2,8,8,form_text,出荷本数,Shipped
+178,0x2E423,189475,sjis,2,4,4,form_text,価格,Cost
+179,0x2E452,189522,sjis,2,8,8,form_text,タイトル,Title
+180,0x2E52F,189743,sjis,2,6,6,form_text,契約書,Deal
+181,0x2E894,190612,sjis,2,6,6,form_text,やめる,Cancel
+182,0x2E8BE,190654,sjis,2,8,8,form_text,契約する,Sign
+183,0x2E8F3,190707,sjis,2,2,2,form_text,円,Y
+184,0x2E940,190784,sjis,2,4,4,form_text,残り,Left
+185,0x2E966,190822,sjis,2,2,2,form_text,円,Y
+186,0x2E9B2,190898,sjis,2,4,4,form_text,資金,Cash
+187,0x2EA02,190978,sjis,2,2,2,form_text,円,Y
+188,0x2EA28,191016,sjis,2,6,6,form_text,契約料,Fee
+189,0x2EA68,191080,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+190,0x2EABB,191163,sjis,2,14,14,form_text,ロイヤリティー,Royalty
+191,0x2EB0D,191245,sjis,2,4,4,form_text,題名,Name
+192,0x2EB37,191287,sjis,2,20,20,form_text,人気ソフトランキング,Top Game Ranking
+193,0x2EEE1,192225,sjis,1,2,2,form_text,神,A+
+194,0x2EEE6,192230,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+195,0x2EFB5,192437,sjis,2,8,8,form_text,タイトル,Title
+196,0x2EFE8,192488,sjis,2,12,12,form_text,売り上げ本数,Copies Sold
+197,0x2F01D,192541,sjis,2,6,6,form_text,会社名,Firm
+198,0x2F0CA,192714,sjis,2,4,4,form_text,順位,Rank
+199,0x2F13F,192831,sjis,2,8,8,form_text,台数決定,Confirm
+200,0x2F4A2,193698,sjis,2,14,14,form_text,再出荷する台数,Reship units
+201,0x2F528,193832,sjis,2,8,8,form_text,費用１台,Per Unit
+202,0x2F554,193876,sjis,2,2,2,form_text,台,pc
+203,0x2F56F,193903,sjis,2,8,8,form_text,合計金額,Total
+204,0x2F5C9,193993,sjis,2,2,2,form_text,円,Y
+205,0x2F616,194070,sjis,2,8,8,form_text,残り資金,Balance
+206,0x2F644,194116,sjis,2,8,8,form_text,合計費用,Total
+207,0x2F697,194199,sjis,2,2,2,form_text,円,Y
+208,0x2F6BD,194237,sjis,2,4,4,form_text,資金,Cash
+209,0x2F709,194313,sjis,2,2,2,form_text,円,Y
+210,0x2F728,194344,sjis,2,4,4,form_text,決定,OK
+211,0x2F750,194384,sjis,2,6,6,form_text,やめる,Cancel
+212,0x2F783,194435,sjis,2,14,14,form_text,ソフトの完成度,Progress
+213,0x2FB2E,195374,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+214,0x2FB8D,195469,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+215,0x2FBD1,195537,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+216,0x2FC24,195620,sjis,2,4,4,form_text,ない,None
+217,0x2FC92,195730,sjis,2,4,4,form_text,ない,None
+218,0x2FD00,195840,sjis,2,4,4,form_text,ない,None
+219,0x2FD2F,195887,sjis,2,4,4,form_text,ない,None
+220,0x2FD73,195955,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+221,0x2FDDF,196063,sjis,2,4,4,form_text,銀行,Bank
+222,0x30166,196966,sjis,2,8,8,form_text,借金する,Borrow
+223,0x30190,197008,sjis,2,4,4,form_text,借金,Loan
+224,0x3023D,197181,sjis,2,2,2,form_text,円,Y
+225,0x30268,197224,sjis,2,2,2,form_text,円,Y
+226,0x30293,197267,sjis,2,2,2,form_text,円,Y
+227,0x30308,197384,sjis,2,4,4,form_text,金額,Amt.
+228,0x3037C,197500,sjis,2,6,6,form_text,返済日,Due
+229,0x303C7,197575,sjis,2,4,4,form_text,帰る,Exit
+230,0x303F7,197623,sjis,2,2,2,form_text,円,Y
+231,0x30440,197696,sjis,2,10,10,form_text,現在の資金,Cash Now
+232,0x307C6,198598,sjis,2,12,12,form_text,宣伝メディア,Ad Media
+233,0x307F4,198644,sjis,2,22,22,form_text,ダイレクトメールを出す,Send direct mail
+234,0x3082C,198700,sjis,2,14,14,form_text,ポスターを貼る,Put up posters
+235,0x3085C,198748,sjis,2,18,18,form_text,テレビでＣＭをする,Run a TV ad
+236,0x30890,198800,sjis,2,18,18,form_text,ラジオでＣＭをする,Run a radio ad
+237,0x308C4,198852,sjis,2,12,12,form_text,新聞に載せる,Newspaper ad
+238,0x308F4,198900,sjis,2,12,12,form_text,雑誌に載せる,Magazine ad
+239,0x30928,198952,sjis,2,4,4,form_text,決定,OK
+240,0x30950,198992,sjis,2,6,6,form_text,やめる,Cancel
+241,0x309F7,199159,sjis,2,2,2,form_text,円,Y
+242,0x30A1D,199197,sjis,2,4,4,form_text,残金,Left
+243,0x30A6A,199274,sjis,2,2,2,form_text,円,Y
+244,0x30A90,199312,sjis,2,2,2,form_text,円,Y
+245,0x30AB6,199350,sjis,2,4,4,form_text,費用,Cost
+246,0x30ADE,199390,sjis,2,4,4,form_text,資金,Cash
+247,0x30B07,199431,sjis,2,8,8,form_text,本数決定,Confirm
+248,0x30E6C,200300,sjis,2,6,6,form_text,やめる,Cancel
+249,0x30E96,200342,sjis,2,4,4,form_text,決定,OK
+250,0x30EBC,200380,sjis,2,8,8,form_text,合計金額,Total
+251,0x30EF0,200432,sjis,2,2,2,form_text,円,Y
+252,0x30F42,200514,sjis,2,4,4,form_text,資金,Cash
+253,0x30F6C,200556,sjis,2,2,2,form_text,円,Y
+254,0x30FC6,200646,sjis,2,8,8,form_text,合計費用,Total
+255,0x30FF2,200690,sjis,2,8,8,form_text,合計売上,Total
+256,0x31052,200786,sjis,2,2,2,form_text,円,Y
+257,0x31078,200824,sjis,2,8,8,form_text,残り資金,Balance
+258,0x310DB,200923,sjis,2,2,2,form_text,円,Y
+259,0x3111D,200989,sjis,2,14,14,form_text,再出荷する本数,Reship qty
+260,0x3117F,201087,sjis,2,2,2,form_text,本,pc
+261,0x311A7,201127,sjis,2,12,12,form_text,ゲーム機発売,Launch
+262,0x31510,202000,sjis,2,4,4,form_text,詳細,Info
+263,0x315D7,202199,sjis,2,8,8,form_text,出荷台数,Shipped
+264,0x31670,202352,sjis,2,8,8,form_text,費用１台,Per Unit
+265,0x316BD,202429,sjis,2,8,8,form_text,合計金額,Total
+266,0x318EA,202986,sjis,2,8,8,form_text,発売開始,Launch
+267,0x3193A,203066,sjis,2,4,4,form_text,情報,Info
+268,0x31CEE,204014,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+269,0x31DD3,204243,sjis,2,6,6,form_text,不満度,Upset
+270,0x31DFD,204285,sjis,2,6,6,form_text,知名度,Fame
+271,0x31E3B,204347,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+272,0x31E68,204392,sjis,2,6,6,form_text,技術力,Tech
+273,0x31EBB,204475,sjis,2,2,2,form_text,円,Y
+274,0x31EE6,204518,sjis,2,8,8,form_text,今年利益,Yr Prof.
+275,0x31F3E,204606,sjis,2,2,2,form_text,円,Y
+276,0x31F69,204649,sjis,2,8,8,form_text,今月利益,Mo Prof.
+277,0x31FC1,204737,sjis,2,2,2,form_text,円,Y
+278,0x31FEC,204780,sjis,2,8,8,form_text,今週利益,Wk Prof.
+279,0x3201B,204827,sjis,2,2,2,form_text,週,Wk
+280,0x32061,204897,sjis,2,2,2,form_text,月,Mo
+281,0x320A7,204967,sjis,2,2,2,form_text,年,Yr
+282,0x320EE,205038,sjis,2,2,2,form_text,円,Y
+283,0x3213E,205118,sjis,2,4,4,form_text,資金,Cash
+284,0x32167,205159,sjis,2,12,12,form_text,ゲーム機開発,Console Dev
+285,0x324D0,206032,sjis,2,8,8,form_text,合計費用,Total
+286,0x3252B,206123,sjis,2,2,2,form_text,円,Y
+287,0x32551,206161,sjis,2,4,4,form_text,資金,Cash
+288,0x32579,206201,sjis,2,4,4,form_text,費用,Cost
+289,0x325C8,206280,sjis,2,2,2,form_text,円,Y
+290,0x32613,206355,sjis,2,4,4,form_text,残金,Left
+291,0x32662,206434,sjis,2,2,2,form_text,円,Y
+292,0x3267F,206463,sjis,2,8,8,form_text,処理速度,Speed
+293,0x326AB,206507,sjis,2,6,6,form_text,おそい,Slow
+294,0x326D5,206549,sjis,2,6,6,form_text,ふつう,Normal
+295,0x32700,206592,sjis,2,6,6,form_text,はやい,Fast
+296,0x32729,206633,sjis,2,4,4,form_text,方針,Plan
+297,0x32750,206672,sjis,2,20,20,form_text,遅くてもいい物を作る,Slow but good
+298,0x32787,206727,sjis,2,20,20,form_text,なるべく早く開発する,Develop ASAP
+299,0x327BE,206782,sjis,2,20,20,form_text,なるべく安く開発する,Develop cheaply
+300,0x327F7,206839,sjis,2,6,6,form_text,大きさ,Size
+301,0x32820,206880,sjis,2,8,8,form_text,携帯可能,Portable
+302,0x3284B,206923,sjis,2,4,4,form_text,普通,Norm
+303,0x32874,206964,sjis,2,8,8,form_text,メディア,Media
+304,0x328CF,207055,sjis,2,18,18,form_text,フロッピーディスク,Floppy Disk
+305,0x32904,207108,sjis,2,12,12,form_text,カートリッジ,Cartridge
+306,0x32937,207159,sjis,2,8,8,form_text,開発開始,Start
+307,0x32963,207203,sjis,2,6,6,form_text,やめる,Cancel
+308,0x32997,207255,sjis,2,8,8,form_text,出荷本数,Shipped
+309,0x32DA1,208289,sjis,2,8,8,form_text,タイトル,Title
+310,0x331E7,209383,sjis,2,16,16,form_text,ゲームソフト開発,Game Development
+311,0x33552,210258,sjis,2,8,8,form_text,ジャンル,Genre
+312,0x335A1,210337,sjis,2,4,4,form_text,機種,Sys.
+313,0x33608,210440,sjis,2,8,8,form_text,合計費用,Total
+314,0x3363C,210492,sjis,2,2,2,form_text,円,Y
+315,0x33693,210579,sjis,2,4,4,form_text,残金,Left
+316,0x336E0,210656,sjis,2,2,2,form_text,円,Y
+317,0x33737,210743,sjis,2,4,4,form_text,費用,Cost
+318,0x3375F,210783,sjis,2,4,4,form_text,資金,Cash
+319,0x33787,210823,sjis,2,2,2,form_text,円,Y
+320,0x337D5,210901,sjis,2,20,20,form_text,キャラクターデザイン,Character Design
+321,0x3380C,210956,sjis,2,16,16,form_text,人気漫画家に頼む,Top manga artist
+322,0x3383F,211007,sjis,2,12,12,form_text,漫画家に頼む,Manga artist
+323,0x3386E,211054,sjis,2,22,22,form_text,イラストレーターに頼む,Hire an illustrator
+324,0x338A7,211111,sjis,2,10,10,form_text,自社で描く,In-house
+325,0x338D8,211160,sjis,2,8,8,form_text,開発開始,Start
+326,0x33904,211204,sjis,2,6,6,form_text,やめる,Cancel
+327,0x33A47,211527,sjis,2,10,10,form_text,利益グラフ,Profit
+328,0x33DFD,212477,sjis,2,4,4,form_text,週間,Week
+329,0x33E26,212518,sjis,2,4,4,form_text,月間,Mon.
+330,0x33F3A,212794,sjis,2,6,6,form_text,-500万,-5M
+331,0x342AB,213675,sjis,2,20,20,form_text,ゲーム機の売上グラフ,Console Sales Graph
+332,0x34C83,216195,sjis,2,14,14,form_text,毎月の売り上げ,Monthly Sales
+333,0x34FED,217069,sjis,2,14,14,form_text,毎年の売り上げ,Yearly Sales
+334,0x3501E,217118,sjis,2,14,14,form_text,毎月の売り上げ,Monthly Sales
+335,0x35224,217636,sjis,2,6,6,form_text,その他,Other
+336,0x354E7,218343,sjis,2,4,4,form_text,合計,Sum
+337,0x35534,218420,sjis,2,8,8,form_text,社員給料,Salaries
+338,0x35567,218471,sjis,2,6,6,form_text,宣伝費,Ads
+339,0x35598,218520,sjis,2,8,8,form_text,開発機材,Equip.
+340,0x355CB,218571,sjis,2,10,10,form_text,自動販売機,Vending
+341,0x35600,218624,sjis,2,8,8,form_text,ゲーム機,Console
+342,0x35633,218675,sjis,2,12,12,form_text,ゲームソフト,Games
+343,0x35668,218728,sjis,2,4,4,form_text,合計,Sum
+344,0x356B5,218805,sjis,2,4,4,form_text,支出,Exp.
+345,0x356DD,218845,sjis,2,4,4,form_text,収入,Inc.
+346,0x3574F,218959,sjis,2,12,12,form_text,売り上げ詳細,Sales Detail
+347,0x35768,218984,sjis,1,2,2,form_text,神,A+
+348,0x3576D,218989,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+349,0x357BF,219071,sjis,2,18,18,form_text,ゲーム機の出荷台数,Console Shipments
+350,0x360D1,221393,sjis,2,8,8,form_text,在庫台数,In Stock
+351,0x36122,221474,sjis,2,8,8,form_text,売上台数,Sold
+352,0x36173,221555,sjis,2,4,4,form_text,価格,Cost
+353,0x3619B,221595,sjis,2,10,10,form_text,ゲーム機名,Console
+354,0x363EA,222186,sjis,2,12,12,form_text,開発機材購入,Buy Equip.
+355,0x36750,223056,sjis,2,4,4,form_text,情報,Info
+356,0x36780,223104,sjis,2,4,4,form_text,価格,Cost
+357,0x367CA,223178,sjis,2,2,2,form_text,円,Y
+358,0x367F0,223216,sjis,2,12,12,form_text,パソコン本体,Computer
+359,0x36820,223264,sjis,2,4,4,form_text,速度,Spd.
+360,0x36848,223304,sjis,2,4,4,form_text,人気,Pop.
+361,0x368E5,223461,sjis,2,4,4,form_text,購入,Buy
+362,0x3690F,223503,sjis,2,6,6,form_text,やめる,Cancel
+363,0x3818B,229771,sjis,2,10,10,form_text,ゲーム完成,Game Done
+364,0x384F2,230642,sjis,2,4,4,form_text,詳細,Info
+365,0x3852F,230703,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+366,0x39B37,236343,sjis,2,4,4,form_text,機種,Sys.
+367,0x39B5F,236383,sjis,2,8,8,form_text,ジャンル,Genre
+368,0x39B8D,236429,sjis,2,4,4,form_text,題名,Name
+369,0x39BB8,236472,sjis,2,4,4,form_text,決定,OK
+370,0x39BDE,236510,sjis,2,8,8,form_text,合計金額,Total
+371,0x39C13,236563,sjis,2,2,2,form_text,円,Y
+372,0x39C5D,236637,sjis,2,4,4,form_text,資金,Cash
+373,0x39CAD,236717,sjis,2,2,2,form_text,円,Y
+374,0x39CFA,236794,sjis,2,4,4,form_text,残り,Left
+375,0x39D24,236836,sjis,2,2,2,form_text,円,Y
+376,0x39D71,236913,sjis,2,4,4,form_text,売上,Sale
+377,0x39D99,236953,sjis,2,4,4,form_text,費用,Cost
+378,0x39DE6,237030,sjis,2,2,2,form_text,円,Y
+379,0x39E03,237059,sjis,2,18,18,form_text,ソフトの本数と値段,Copies and Price
+380,0x39E8F,237199,sjis,2,2,2,form_text,円,Y
+381,0x39EB3,237235,sjis,2,2,2,form_text,本,pc
+382,0x39ECE,237262,sjis,2,16,16,form_text,アンケートはがき,Survey Card
+383,0x39F01,237313,sjis,2,16,16,form_text,はがきを入れない,No survey card
+384,0x39F34,237364,sjis,2,14,14,form_text,はがきを入れる,Include card
+385,0x39F73,237427,sjis,2,16,16,form_text,開発器材一括購入,Buy All Equip.
+386,0x3A2DE,238302,sjis,2,4,4,form_text,情報,Info
+387,0x3A38A,238474,sjis,2,4,4,form_text,人気,Pop.
+388,0x3A3B2,238514,sjis,2,4,4,form_text,速度,Spd.
+389,0x3A3DA,238554,sjis,2,12,12,form_text,パソコン本体,Computer
+390,0x3A436,238646,sjis,2,4,4,form_text,価格,Cost
+391,0x3A455,238677,sjis,2,4,4,form_text,費用,Cost
+392,0x3A4AB,238763,sjis,2,2,2,form_text,円,Y
+393,0x3A4D6,238806,sjis,2,4,4,form_text,残り,Left
+394,0x3A501,238849,sjis,2,2,2,form_text,台,pc
+395,0x3A5BC,239036,sjis,2,2,2,form_text,円,Y
+396,0x3A5E7,239079,sjis,2,4,4,form_text,費用,Cost
+397,0x3A638,239160,sjis,2,2,2,form_text,円,Y
+398,0x3A663,239203,sjis,2,4,4,form_text,資金,Cash
+399,0x3A6AD,239277,sjis,2,6,6,form_text,やめる,Cancel
+400,0x3A6D7,239319,sjis,2,4,4,form_text,購入,Buy
+401,0x3BF2B,245547,sjis,2,10,10,form_text,バージョン,Version
+402,0x3C299,246425,sjis,2,6,6,form_text,閉じる,Close
+403,0x3C2E9,246505,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+404,0x3F4EE,259310,sjis,2,8,8,form_text,売り上げ,Sales
+405,0x3F854,260180,sjis,2,6,6,form_text,閉じる,Close
+406,0x43DFA,278010,sjis,2,10,10,form_text,社員の意見,Opinions
+407,0x46299,287385,sjis,2,6,6,form_text,閉じる,Close
+408,0x48A4F,297551,sjis,2,8,8,form_text,社員解雇,Dismiss
+409,0x48DB4,298420,sjis,2,6,6,form_text,やめる,Cancel
+410,0x48DDE,298462,sjis,2,8,8,form_text,解雇する,Fire
+411,0x48E27,298535,sjis,2,4,4,form_text,情報,Info
+412,0x48E66,298598,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+413,0x48E93,298643,sjis,2,4,4,form_text,知力,IQ
+414,0x48ECB,298699,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+415,0x48EF8,298744,sjis,2,4,4,form_text,体力,Stam
+416,0x48F20,298784,sjis,2,2,2,form_text,円,Y
+417,0x48F6A,298858,sjis,2,4,4,form_text,給料,Pay
+418,0x48F92,298898,sjis,2,2,2,form_text,歳,yo
+419,0x48FDA,298970,sjis,2,4,4,form_text,年齢,Age
+420,0x49021,299041,sjis,2,4,4,form_text,名前,Name
+421,0x5038B,328587,sjis,2,8,8,form_text,社員詳細,Details
+422,0x506F2,329458,sjis,2,6,6,form_text,閉じる,Close
+423,0x580C7,360647,sjis,2,4,4,form_text,名前,Name
+424,0x58110,360720,sjis,2,4,4,form_text,年齢,Age
+425,0x5815A,360794,sjis,2,2,2,form_text,歳,yo
+426,0x58180,360832,sjis,2,4,4,form_text,給料,Pay
+427,0x581CC,360908,sjis,2,2,2,form_text,円,Y
+428,0x581F2,360946,sjis,2,4,4,form_text,体力,Stam
+429,0x5822A,361002,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+430,0x58257,361047,sjis,2,4,4,form_text,知力,IQ
+431,0x5828E,361102,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+432,0x582BA,361146,sjis,2,4,4,form_text,雇う,Hire
+433,0x5861A,362010,sjis,2,4,4,form_text,情報,Info
+434,0x5864A,362058,sjis,2,4,4,form_text,名前,Name
+435,0x58691,362129,sjis,2,4,4,form_text,年齢,Age
+436,0x586DB,362203,sjis,2,2,2,form_text,歳,yo
+437,0x58701,362241,sjis,2,4,4,form_text,給料,Pay
+438,0x5874D,362317,sjis,2,2,2,form_text,円,Y
+439,0x58773,362355,sjis,2,4,4,form_text,体力,Stam
+440,0x587AB,362411,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+441,0x587D8,362456,sjis,2,4,4,form_text,知力,IQ
+442,0x5880F,362511,sjis,1,15,15,font,ＭＳ Ｐゴシック,
+443,0x58835,362549,sjis,2,8,8,form_text,雇わない,No Hire
+444,0x58861,362593,sjis,2,4,4,form_text,雇う,Hire
+445,0x60EFF,397055,sjis,2,14,14,form_text,ツールボックス,Toolbox
+446,0x6AB1F,437023,sjis,2,14,14,form_text,出版社で交渉中,At Publisher
+447,0x799F6,498166,sjis,2,6,6,form_text,ビル内,Office
+448,0xAC5AC,705964,utf16,4,14,7,code_literal,毎年の売り上げ,Yearly
+449,0xAC614,706068,utf16,4,14,7,code_literal,毎月の売り上げ,Monthly
+450,0xAE718,714520,utf16,4,10,5,code_literal,-500万,-5M
+451,0xAEAB4,715444,utf16,4,20,10,code_literal,社員が一人もいません,No staff.
+452,0xAEB80,715648,utf16,4,20,10,code_literal,社員が一人もいません,No staff.
+453,0xAEC44,715844,utf16,4,32,16,code_literal,一度に借りれるのは３つまでです。,Max 3 loans.
+454,0xAF046,716870,utf16,4,16,8,code_literal,ゲーム発展途上国,Game Dev
+455,0xAF070,716912,utf16,4,20,10,code_literal,ゲームを終了します。,Quit game.
+456,0xAF3E6,717798,utf16,4,32,16,code_literal,ではこの話はなかったということで,"No deal, then."
+457,0xAF8E4,719076,utf16,4,14,7,code_literal,毎月の売り上げ,Monthly
+458,0xAF948,719176,utf16,4,14,7,code_literal,毎年の売り上げ,Yearly
+459,0xB05A6,722342,utf16,4,2,1,code_literal,台,u
+460,0xB0ACA,723658,utf16,4,84,42,file_filter,すべてのﾌｧｲﾙ (*.*)|*.*|ゲーム発展途上国 (*.ght)|*.ght|,All files (*.*)|*.*|GameDev (*.ght)|*.ght|
+461,0xB0C1C,723996,utf16,4,16,8,code_literal,ゲーム発展途上国,Game Dev
+462,0xB0C46,724038,utf16,4,28,14,code_literal,ゲームをはじめからしますか。,New game?
+463,0xB15AE,726446,utf16,4,16,8,code_literal,ゲーム発展途上国,Game Dev
+464,0xB181A,727066,utf16,4,2,1,code_literal,台,u
+465,0xB19C4,727492,utf16,4,2,1,code_literal,円,Y
+466,0xB1EA0,728736,utf16,4,34,17,code_literal,ソフトは３４０個までしか作れません,Max 340 games.
+467,0xB1F1C,728860,utf16,4,36,18,code_literal,一度に４つ以上ソフトは開発できません,Max 4 at a time.
+468,0xB2018,729112,utf16,4,34,17,code_literal,ソフトは３４０個までしか作れません,Max 340 games.
+469,0xB2094,729236,utf16,4,36,18,code_literal,一度に４つ以上ソフトは開発できません,Max 4 at a time.
+470,0xB2308,729864,utf16,4,34,17,code_literal,ソフトは３４０個までしか作れません,Max 340 games.
+471,0xB2384,729988,utf16,4,36,18,code_literal,一度に４つ以上ソフトは開発できません,Max 4 at a time.
+472,0xB28D2,731346,utf16,4,84,42,file_filter,すべてのﾌｧｲﾙ (*.*)|*.*|ゲーム発展途上国 (*.GHT)|*.GHT|,All files (*.*)|*.*|GameDev (*.GHT)|*.GHT|
+473,0xB2A62,731746,utf16,4,16,8,code_literal,ゲーム発展途上国,Game Dev
+474,0xB2A8C,731788,utf16,4,24,12,code_literal,出版社に交渉に行きます。,Negotiating.
+475,0xB2C14,732180,utf16,4,20,10,code_literal,ゲーム発展途上国  ,Game Dev  
+476,0xB2C5A,732250,utf16,4,4,2,code_literal,年 ,Y 
+477,0xB2C78,732280,utf16,4,4,2,code_literal,月 ,M 
+478,0xB2C96,732310,utf16,4,4,2,code_literal,週 ,W 
+479,0xB2CAA,732330,utf16,4,8,4,code_literal,  資金,Cash
+480,0xB2CCC,732364,utf16,4,2,1,code_literal,円,Y
+481,0xB2DAA,732586,utf16,4,12,6,code_literal,ゲーム機開発,HW Dev
+482,0xB2DD0,732624,utf16,4,12,6,code_literal,開発するのに,Costs 
+483,0xB2DF0,732656,utf16,4,10,5,code_literal,円必要です, yen
+484,0xB326E,733806,utf16,4,14,7,code_literal,ゲーム機再出荷,Reship
+485,0xB329C,733852,utf16,4,18,9,code_literal,を再出荷しますか。,Reship?
+486,0xB3566,734566,utf16,4,2,1,code_literal,本,c
+487,0xB3726,735014,utf16,4,2,1,code_literal,本,c
+488,0xB3ED4,736980,utf16,4,22,11,code_literal,これ以上拡張できません,Max size.
+489,0xB3F34,737076,utf16,4,8,4,code_literal,ビル拡張,Bldg
+490,0xB3F56,737110,utf16,4,36,18,code_literal,ビルを拡張します。３億円かかります。,Expand: 300M yen.
+491,0xB4098,737432,utf16,4,18,9,code_literal,技術力が足りません,Need tech
+492,0xB40FC,737532,utf16,4,34,17,code_literal,ゲーム機は１２個までしか作れません,Max 12 consoles.
+493,0xB4170,737648,utf16,4,20,10,code_literal,ゲーム機は開発中です,In dev now
+494,0xB4526,738598,utf16,4,6,3,code_literal,の宣伝, ad
+495,0xB4582,738690,utf16,4,6,3,code_literal,の宣伝, ad
+496,0xB4858,739416,utf16,4,4,2,code_literal,借金,Ln
+497,0xB487A,739450,utf16,4,14,7,code_literal,円借金しますか,Y loan?
+498,0xB4C56,740438,utf16,4,22,11,code_literal,もう自販機はおけません,Max vending
+499,0xB4CD4,740564,utf16,4,22,11,code_literal,もう自販機はおけません,Max vending
+500,0xB4D1E,740638,utf16,4,6,3,code_literal,自販機,Vnd
+501,0xB4D3E,740670,utf16,4,36,18,code_literal,自動販売機を置きます、１０万円です。,Vending: 100K yen
+502,0xB4ECC,741068,utf16,4,2,1,code_literal,円,Y
+503,0xB4F2E,741166,utf16,4,2,1,code_literal,台,u
+504,0xB4F90,741264,utf16,4,2,1,code_literal,台,u
+505,0xB5092,741522,utf16,4,26,13,code_literal,これ以上机を追加できません,Max desks.
+506,0xB5114,741652,utf16,4,26,13,code_literal,これ以上机を追加できません,Max desks.
+507,0xB5162,741730,utf16,4,8,4,code_literal,机を追加,Desk
+508,0xB5184,741764,utf16,4,32,16,code_literal,机を追加します。１机４万円です。,Desk: 40K yen.
+509,0xB55CA,742858,utf16,4,12,6,code_literal,パソコン本体,Comp.
+510,0xB5B66,744294,utf16,4,12,6,code_literal,カートリッジ,Cart.
+511,0xB5BAC,744364,utf16,4,18,9,code_literal,フロッピーディスク,Floppy
+512,0xB5C3E,744510,utf16,4,4,2,code_literal,普通,OK
+513,0xB5C7C,744572,utf16,4,8,4,code_literal,携帯可能,Port
+514,0xB5CBE,744638,utf16,4,6,3,code_literal,はやい,Hi
+515,0xB5CFE,744702,utf16,4,6,3,code_literal,ふつう,Mid
+516,0xB5D3E,744766,utf16,4,6,3,code_literal,おそい,Low
+517,0xB5E2E,745006,utf16,4,2,1,code_literal,年,Y
+518,0xB5E52,745042,utf16,4,2,1,code_literal,月,M
+519,0xB5E76,745078,utf16,4,2,1,code_literal,週,W
+520,0xB62F8,746232,utf16,4,2,1,code_literal,円,Y
+521,0xB6368,746344,utf16,4,2,1,code_literal,本,c
+522,0xB63DC,746460,utf16,4,2,1,code_literal,本,c
+523,0xB671E,747294,utf16,4,18,9,code_literal,ゲームソフト再出荷,Reship
+524,0xB675A,747354,utf16,4,18,9,code_literal,を再出荷しますか。,Reship?
+525,0xB780A,751626,utf16,4,4,2,code_literal,年 ,Y 
+526,0xB7828,751656,utf16,4,4,2,code_literal,月 ,M 
+527,0xB7846,751686,utf16,4,4,2,code_literal,週 ,W 
+528,0xB7C7A,752762,utf16,4,20,10,code_literal,３Ｄアクションゲーム,3D Action
+529,0xB7CD2,752850,utf16,4,26,13,code_literal,３Ｄｼｭｰﾃｨﾝｸﾞゲーム,3D Shooter
+530,0xB7D30,752944,utf16,4,20,10,code_literal,３Ｄレーシングゲーム,3D Racing
+531,0xB7D88,753032,utf16,4,14,7,code_literal,３Ｄ格闘ゲーム,3DFight
+532,0xB7DDA,753114,utf16,4,20,10,code_literal,フライトシュミレータ,Flight Sim
+533,0xB7F3E,753470,utf16,4,20,10,code_literal,３Ｄアクションゲーム,3D Action
+534,0xB7F96,753558,utf16,4,26,13,code_literal,３Ｄｼｭｰﾃｨﾝｸﾞゲーム,3D Shooter
+535,0xB7FF4,753652,utf16,4,20,10,code_literal,３Ｄレーシングゲーム,3D Racing
+536,0xB804C,753740,utf16,4,14,7,code_literal,３Ｄ格闘ゲーム,3DFight
+537,0xB809E,753822,utf16,4,20,10,code_literal,フライトシュミレータ,Flight Sim
+538,0xB8450,754768,utf16,4,12,6,code_literal,パソコン本体,Comp.
+539,0xB8516,754966,utf16,4,12,6,code_literal,パソコン本体,Comp.
+540,0xB85DC,755164,utf16,4,12,6,code_literal,パソコン本体,Comp.
+541,0xB8AD2,756434,utf16,4,2,1,code_literal,本,c
+542,0xB8D80,757120,utf16,4,22,11,code_literal,会社名を決めてください,Firm name.
+543,0xB8E08,757256,utf16,4,20,10,code_literal,名前を決めてください,Your name.
+544,0xB91D2,758226,utf16,4,24,12,code_literal,１億本以内にしてください,Max 100M.
+545,0xB9492,758930,utf16,4,6,3,code_literal,開発中,Dev
+546,0xB94E4,759012,utf16,4,4,2,code_literal,ない,No
+547,0xBA3E6,762854,utf16,4,12,6,code_literal,パソコン本体,Comp.
+548,0xBA4E2,763106,utf16,4,2,1,code_literal,円,Y
+549,0xBA520,763168,utf16,4,2,1,code_literal,円,Y
+550,0xBAF74,765812,utf16,4,12,6,code_literal,パソコン本体,Comp.
+551,0xBB01C,765980,utf16,4,12,6,code_literal,パソコン本体,Comp.
+552,0xBB0C4,766148,utf16,4,12,6,code_literal,パソコン本体,Comp.
+553,0xBB136,766262,utf16,4,2,1,code_literal,円,Y
+554,0xBB174,766324,utf16,4,2,1,code_literal,円,Y
+555,0xBB39A,766874,utf16,4,20,10,code_literal,もう社員は雇えません,Staff max.
+556,0xBB41E,767006,utf16,4,20,10,code_literal,もう社員は雇えません,Staff max.
+557,0xBB5A6,767398,utf16,4,18,9,code_literal,社員を採用しました,Hired!
+558,0xBB878,768120,utf16,4,6,3,code_literal,出版社,Pub
+559,0xBB896,768150,utf16,4,24,12,code_literal,ゲームを作っていいですよ,Go ahead.
+560,0xBB8DE,768222,utf16,4,6,3,code_literal,出版社,Pub
+561,0xBB8FE,768254,utf16,4,50,25,code_literal,利益の２０％はうちがもらうということでいいですか。,We take 20% profit. OK?
+562,0xBB9AC,768428,utf16,4,6,3,code_literal,出版社,Pub
+563,0xBB9CC,768460,utf16,4,56,28,code_literal,では、利益の１６％はうちがもらうということでいいですか。,How about 16% of profit?
+564,0xBBA80,768640,utf16,4,6,3,code_literal,出版社,Pub
+565,0xBBAA0,768672,utf16,4,56,28,code_literal,では、利益の１２％はうちがもらうということでいいですか。,How about 12% of profit?
+566,0xBBB54,768852,utf16,4,6,3,code_literal,出版社,Pub
+567,0xBBB72,768882,utf16,4,44,22,code_literal,では、この話はなかったということで。また今度,No deal. Another time.
+568,0xBBDB2,769458,utf16,4,24,12,code_literal,１億本以内にしてください,Max 100M.
+569,0xBC140,770368,utf16,4,20,10,code_literal,名前を入れてください,Your name.
+570,0xBC5EC,771564,utf16,4,8,4,code_literal,続編制作,Seq.
+571,0xBC610,771600,utf16,4,16,8,code_literal,の続編を作ります, sequel
+572,0xBEB50,781136,utf16,4,10,5,code_literal,５万本突破,50K+!
+573,0xBEBA8,781224,utf16,4,34,17,code_literal,の出荷本数が５万本を突破しました。, hit 50K units.
+574,0xBEC7A,781434,utf16,4,12,6,code_literal,１０万本突破,100K+!
+575,0xBECD4,781524,utf16,4,36,18,code_literal,の出荷本数が１０万本を突破しました。, hit 100K units.
+576,0xBEDA8,781736,utf16,4,12,6,code_literal,５０万本突破,500K+!
+577,0xBEE02,781826,utf16,4,36,18,code_literal,の出荷本数が５０万本を突破しました。, hit 500K units.
+578,0xBEED6,782038,utf16,4,14,7,code_literal,１００万本突破,1M hit!
+579,0xBEF32,782130,utf16,4,38,19,code_literal,の出荷本数が１００万本を突破しました。, hit 1M units.
+580,0xBFDF6,785910,utf16,4,22,11,code_literal,ゲーム機が完成しました,Cons. done.
+581,0xBFFE4,786404,utf16,4,20,10,code_literal,ゲームが完成しました,Game done!
+582,0xC008E,786574,utf16,4,20,10,code_literal,ゲームが完成しました,Game done!
+583,0xC0138,786744,utf16,4,20,10,code_literal,ゲームが完成しました,Game done!
+584,0xC01E2,786914,utf16,4,20,10,code_literal,ゲームが完成しました,Game done!
+585,0xC04CA,787658,utf16,4,24,12,code_literal,１億本以内にしてください,Max 100M.
+586,0xC0596,787862,utf16,4,24,12,code_literal,１億円以内にしてください,Max 100M Y.
+587,0xC09F2,788978,utf16,4,248,124,code_literal,  ついにゲームコンピューターが発売された。                                  ゲームコンピューターは安いうえに性能もそこそこいいのでこれから普及するものと思われる。あとは、発売されるソフトがどのくらいかが楽しみだ。,"  At last, the Game Computer is out.                              It is cheap and decent, so it should catch on."
+588,0xC0B24,789284,utf16,4,246,123,code_literal,  ファミリーアーケードが２月に発売した。                                        しかし売れ行きはいいとは言えず。この先が不安だ、しかし機能は充実しているのでいいソフトが出れば、かなり普及するかもしれない。,  Family Arcade was released in February.                         Sales are slow but it is feature-rich. Needs good games.
+589,0xC0C54,789588,utf16,4,172,86,code_literal,  ニューワールドは３Ｄポリゴン機能を備えた、次世代ゲーム機だ。     価格もかなり安めなのでかなり普及すると思われる、ソフトもすでにかなり開発中なのでなかなか楽しみだ。,"  NewWorld is a next-gen 3D console.         Cheap, with many games coming. Looks fun!"
+590,0xC0D3A,789818,utf16,4,266,133,code_literal,   ドリームプレイヤーは発売と共に行列ができて売り切れてしまったという人気製品だ。                         すでに多くのメーカーがソフトを開発中でまもなく発売するらしい。    ３Ｄポリゴン表示もできるので、すごいソフトが発売されるだろう。,  DreamPlayer is a hit: lines formed and it sold out.             Many makers are already developing games for it.
+591,0xC0E7E,790142,utf16,4,196,98,code_literal,   発売したニューゲームはあのゲームコンピューターの後継機種なのでかなり売れるものと思われる。すでに某メーカーは人気ゲームの続編を作っている。かなり普及すると思われるので。今後も目がはなせない。,"NuGame, the Game Computer's successor, should sell well. A sequel is already in the works."
+592,0xC16B8,792248,utf16,4,2,1,code_literal,円,Y
+593,0xC172E,792366,utf16,4,2,1,code_literal,円,Y
+594,0xC17B2,792498,utf16,4,2,1,code_literal,円,Y
+595,0xC1858,792664,utf16,4,2,1,code_literal,円,Y
+596,0xC18C0,792768,utf16,4,2,1,code_literal,円,Y
+597,0xC192C,792876,utf16,4,2,1,code_literal,円,Y
+598,0xC19C6,793030,utf16,4,2,1,code_literal,円,Y
+599,0xC1A3C,793148,utf16,4,2,1,code_literal,円,Y
+600,0xC1AC0,793280,utf16,4,2,1,code_literal,円,Y
+601,0xC1B66,793446,utf16,4,2,1,code_literal,円,Y
+602,0xC1BCE,793550,utf16,4,2,1,code_literal,円,Y
+603,0xC1C3A,793658,utf16,4,2,1,code_literal,円,Y
+604,0xC24DA,795866,utf16,4,20,10,code_literal,なかなか快適で助かる,It's nice.
+605,0xC2528,795944,utf16,4,36,18,code_literal,早くソフトを開発した方がいいと思う。,Make a game soon.
+606,0xC25A4,796068,utf16,4,28,14,code_literal,もう少しでソフトが完成する。,Nearly done.
+607,0xC2648,796232,utf16,4,32,16,code_literal,ゲーム機を開発するといいと思う。,Build a console.
+608,0xC26AA,796330,utf16,4,44,22,code_literal,もうちょっと社員を雇った方が開発が楽になる。,More staff would help.
+609,0xC2726,796454,utf16,4,38,19,code_literal,喉が渇くから自動販売機を置いてほしい。,Please add vending.
+610,0xC279C,796572,utf16,4,38,19,code_literal,喉が渇くから自動販売機を置いてほしい。,Please add vending.
+611,0xC2812,796690,utf16,4,40,20,code_literal,喉が渇くから自動販売機を増やしてほしい。,Add more vending.
+612,0xC28AA,796842,utf16,4,22,11,code_literal,ビルを拡張してほしい。,Need space.
+613,0xC295C,797020,utf16,4,30,15,code_literal,何かソフトを開発した方がいい。,Develop a game.
+614,0xC29F4,797172,utf16,4,40,20,code_literal,社員が使うコンピューターを置いてほしい。,We need computers.
+615,0xC2AA2,797346,utf16,4,36,18,code_literal,社員が座るための机を増やしてほしい。,Need more desks.
+616,0xC2E06,798214,utf16,4,22,11,code_literal,該当者はいませんでした,No matches.
+617,0xC2E74,798324,utf16,4,12,6,code_literal,人残りました, left
+618,0xC2ECE,798414,utf16,4,22,11,code_literal,該当者はいませんでした,No matches.
+619,0xC2F7C,798588,utf16,4,22,11,code_literal,該当者はいませんでした,No matches.
+620,0xC2FEA,798698,utf16,4,12,6,code_literal,人残りました, left
+621,0xC3044,798788,utf16,4,22,11,code_literal,該当者はいませんでした,No matches.
+622,0xC30D2,798930,utf16,4,22,11,code_literal,該当者はいませんでした,No matches.
+623,0xC3140,799040,utf16,4,12,6,code_literal,人残りました, left
+624,0xC31D6,799190,utf16,4,22,11,code_literal,該当者はいませんでした,No matches.
+625,0xC3244,799300,utf16,4,12,6,code_literal,人残りました, left
+626,0xC3444,799812,utf16,4,32,16,code_literal,宣伝するメディアを選んでください,Choose ad media.
+627,0xC3498,799896,utf16,4,4,2,code_literal,宣伝,Ad
+628,0xC34B6,799926,utf16,4,22,11,code_literal,宣伝しますいいですか。,Do the ad?
+629,0xC54D8,808152,utf16,4,20,10,code_literal,ゲームコンピューター,GameComp
+630,0xC5528,808232,utf16,4,12,6,code_literal,開発機材購入,Equip.
+631,0xC554C,808268,utf16,4,44,22,code_literal,ゲームコンピューターの開発機材はありません。,No GameComp gear.
+632,0xC5582,808322,utf16,4,24,12,code_literal,９００万円で買いますか。,Buy: 9M yen?
+633,0xC562A,808490,utf16,4,12,6,code_literal,ニューゲーム,NuGame
+634,0xC5672,808562,utf16,4,12,6,code_literal,開発機材購入,Equip.
+635,0xC5696,808598,utf16,4,36,18,code_literal,ニューゲームの開発機材はありません。,No NuGame gear.
+636,0xC56C4,808644,utf16,4,26,13,code_literal,１０００万円で買いますか。,Buy: 10M yen?
+637,0xC576E,808814,utf16,4,18,9,code_literal,ドリームプレイヤー,DreamPlyr
+638,0xC57BC,808892,utf16,4,12,6,code_literal,開発機材購入,Equip.
+639,0xC57E0,808928,utf16,4,42,21,code_literal,ドリームプレイヤーの開発機材はありません。,No DreamPlyr gear.
+640,0xC5814,808980,utf16,4,26,13,code_literal,１２００万円で買いますか。,Buy: 12M yen?
+641,0xC58BE,809150,utf16,4,14,7,code_literal,ニューワールド,NuWorld
+642,0xC5908,809224,utf16,4,12,6,code_literal,開発機材購入,Equip.
+643,0xC592C,809260,utf16,4,38,19,code_literal,ニューワールドの開発機材はありません。,No NuWorld gear.
+644,0xC595C,809308,utf16,4,26,13,code_literal,１３００万円で買いますか。,Buy: 13M yen?
+645,0xC5A06,809478,utf16,4,12,6,code_literal,スーパー６４,Sup.64
+646,0xC5A4E,809550,utf16,4,12,6,code_literal,開発機材購入,Equip.
+647,0xC5A72,809586,utf16,4,36,18,code_literal,スーパー６４の開発機材はありません。,No Sup.64 gear.
+648,0xC5AA0,809632,utf16,4,26,13,code_literal,１５００万円で買いますか。,Buy: 15M yen?
+649,0xC5B4A,809802,utf16,4,20,10,code_literal,ファミリーアーケード,FamArcade
+650,0xC5B9A,809882,utf16,4,12,6,code_literal,開発機材購入,Equip.
+651,0xC5BBE,809918,utf16,4,44,22,code_literal,ファミリーアーケードの開発機材はありません。,No FamArcade gear.
+652,0xC5BF4,809972,utf16,4,26,13,code_literal,１０００万円で買いますか。,Buy: 10M yen?
+653,0xC5C9E,810142,utf16,4,22,11,code_literal,スーパーコンピューター,SuperComp
+654,0xC5CF0,810224,utf16,4,12,6,code_literal,開発機材購入,Equip.
+655,0xC5D14,810260,utf16,4,46,23,code_literal,スーパーコンピューターの開発機材はありません。,No SuperComp gear.
+656,0xC5D4C,810316,utf16,4,24,12,code_literal,４００万円で買いますか。,Buy: 4M yen?
+657,0xC6816,813078,utf16,4,22,11,code_literal,機種を選択してください,Pick system
+658,0xC6894,813204,utf16,4,26,13,code_literal,ジャンルを選択してください,Pick a genre.
+659,0xC693C,813372,utf16,4,4,2,code_literal,開発,Go
+660,0xC695A,813402,utf16,4,14,7,code_literal,開発しますか。,Start?
+661,0xC7212,815634,utf16,4,22,11,code_literal,機種を選択してください,Pick system
+662,0xC7290,815760,utf16,4,26,13,code_literal,ジャンルを選択してください,Pick a genre.
+663,0xC7338,815928,utf16,4,4,2,code_literal,開発,Go
+664,0xC7356,815958,utf16,4,14,7,code_literal,開発しますか。,Start?
+665,0xC92DA,824026,utf16,4,14,7,code_literal,おサルの大冒険,Ape Run
+666,0xC9302,824066,utf16,4,8,4,code_literal,もくそん,Moku
+667,0xC9324,824100,utf16,4,8,4,code_literal,なかなか,Good
+668,0xC935A,824154,utf16,4,8,4,code_literal,バーバ伝,Baba
+669,0xC937C,824188,utf16,4,6,3,code_literal,バーバ,Bab
+670,0xC939C,824220,utf16,4,6,3,code_literal,超人気,Hot
+671,0xC93EE,824302,utf16,4,8,4,code_literal,山崎 努,Tomu
+672,0xC9410,824336,utf16,4,6,3,code_literal,超人気,Hot
+673,0xC9444,824388,utf16,4,12,6,code_literal,カンフウマン,KungFu
+674,0xC946A,824426,utf16,4,8,4,code_literal,高井 准,Jun
+675,0xC948C,824460,utf16,4,8,4,code_literal,さいてい,Poor
+676,0xC94C2,824514,utf16,4,16,8,code_literal,太郎フィステバル,TaroFest
+677,0xC94EC,824556,utf16,4,4,2,code_literal,圭輔,Ke
+678,0xC950A,824586,utf16,4,6,3,code_literal,絶好調,Top
+679,0xC9562,824674,utf16,4,8,4,code_literal,とちくん,Toti
+680,0xC9584,824708,utf16,4,4,2,code_literal,不調,Lo
+681,0xC95D6,824790,utf16,4,6,3,code_literal,語誠一,Sei
+682,0xC95F6,824822,utf16,4,8,4,code_literal,なかなか,Good
+683,0xC962C,824876,utf16,4,20,10,code_literal,ﾄﾚﾝﾃﾞｨボーイズ,TrendyBoys
+684,0xC965A,824922,utf16,4,8,4,code_literal,かきもち,Kaki
+685,0xC967C,824956,utf16,4,6,3,code_literal,絶不調,Bad
+686,0xC96D0,825040,utf16,4,6,3,code_literal,語誠二,Se2
+687,0xC96F0,825072,utf16,4,8,4,code_literal,ほどほど,Fair
+688,0xC9756,825174,utf16,4,10,5,code_literal,スピリッツ,Soul
+689,0xC977A,825210,utf16,4,12,6,code_literal,けっこういい,Decent
+690,0xC97B4,825268,utf16,4,14,7,code_literal,スペースベビィ,SpcBaby
+691,0xC97DC,825308,utf16,4,6,3,code_literal,岩永諭,Iwa
+692,0xC97FC,825340,utf16,4,12,6,code_literal,ボツぎりぎり,Barely
+693,0xC9836,825398,utf16,4,8,4,code_literal,めたりか,Meta
+694,0xC9858,825432,utf16,4,6,3,code_literal,茶太郎,Cha
+695,0xC9878,825464,utf16,4,4,2,code_literal,最高,A+
+696,0xC98AA,825514,utf16,4,6,3,code_literal,馬物語,Nag
+697,0xC98CA,825546,utf16,4,8,4,code_literal,資格三角,Tri.
+698,0xC98EC,825580,utf16,4,4,2,code_literal,結構,OK
+699,0xC991E,825630,utf16,4,12,6,code_literal,かいわれマン,Sprout
+700,0xC9944,825668,utf16,4,8,4,code_literal,和田哲也,Wada
+701,0xC9966,825702,utf16,4,8,4,code_literal,さいてい,Poor
+702,0xC999C,825756,utf16,4,10,5,code_literal,たかしマン,Taka
+703,0xC99C0,825792,utf16,4,4,2,code_literal,珍答,?!
+704,0xC99DE,825822,utf16,4,6,3,code_literal,絶好調,Top
+705,0xC9A12,825874,utf16,4,16,8,code_literal,ろうそくと洗面器,Candle
+706,0xC9A3C,825916,utf16,4,6,3,code_literal,バーバ,Bab
+707,0xC9A5C,825948,utf16,4,10,5,code_literal,すごかった,Wow!
+708,0xC9A94,826004,utf16,4,12,6,code_literal,モミアゲ伝説,Burns
+709,0xC9ABA,826042,utf16,4,8,4,code_literal,小山哲也,Koya
+710,0xC9ADC,826076,utf16,4,4,2,code_literal,最高,A+
+711,0xC9B0E,826126,utf16,4,18,9,code_literal,奇跡のめがねケース,SpecCase
+712,0xC9B3A,826170,utf16,4,6,3,code_literal,しもん,Shi
+713,0xC9B5A,826202,utf16,4,6,3,code_literal,絶不調,Bad
+714,0xC9B8E,826254,utf16,4,10,5,code_literal,つかだ革命,Tsuka
+715,0xC9BB2,826290,utf16,4,6,3,code_literal,邨孫文,Sun
+716,0xC9BD2,826322,utf16,4,8,4,code_literal,よくない,Weak
+717,0xC9C08,826376,utf16,4,22,11,code_literal,ﾑｰﾌﾞﾒﾝﾄもくそん,MoveMoku
+718,0xC9C38,826424,utf16,4,4,2,code_literal,柵社,Co
+719,0xC9C56,826454,utf16,4,12,6,code_literal,けっこういい,Decent
+720,0xC9C90,826512,utf16,4,18,9,code_literal,神田川ｽﾍﾟｼｬﾙ,KandaSpcl
+721,0xC9CBC,826556,utf16,4,8,4,code_literal,もくそん,Moku
+722,0xC9CDE,826590,utf16,4,8,4,code_literal,なかなか,Good
+723,0xC9D14,826644,utf16,4,14,7,code_literal,ボナンザBox,BonzBox
+724,0xC9D3C,826684,utf16,4,10,5,code_literal,チャーリー,Chuck
+725,0xC9D60,826720,utf16,4,6,3,code_literal,大人気,Hit
+726,0xC9D94,826772,utf16,4,18,9,code_literal,theフィッシング,TheFish
+727,0xC9DC0,826816,utf16,4,10,5,code_literal,透る山崎 ,Toru
+728,0xC9DE4,826852,utf16,4,4,2,code_literal,人気,Hi
+729,0xC9E16,826902,utf16,4,20,10,code_literal,モンスターFeice,MonsFeice
+730,0xC9E44,826948,utf16,4,8,4,code_literal,高井 准,Jun
+731,0xC9E66,826982,utf16,4,8,4,code_literal,さいてい,Poor
+732,0xC9E9C,827036,utf16,4,10,5,code_literal,カメマニア,KameM
+733,0xC9EC0,827072,utf16,4,8,4,code_literal,秋元龍司,Akim
+734,0xC9EE2,827106,utf16,4,6,3,code_literal,絶好調,Top
+735,0xC9F16,827158,utf16,4,8,4,code_literal,山猫伝説,Lynx
+736,0xC9F38,827192,utf16,4,4,2,code_literal,圭輔,Ke
+737,0xC9F56,827222,utf16,4,6,3,code_literal,超最高,A++
+738,0xCA152,827730,utf16,4,38,19,code_literal,ゲームコンピューターが発売されました。,GameComp is out!
+739,0xCA1B2,827826,utf16,4,20,10,code_literal,ゲームコンピューター,GameComp
+740,0xCA3AC,828332,utf16,4,38,19,code_literal,ファミリーアーケードが発売されました。,FamArcade is out!
+741,0xCA40C,828428,utf16,4,20,10,code_literal,ファミリーアーケード,FamArcade
+742,0xCA606,828934,utf16,4,32,16,code_literal,ニューワールドが発売されました。,NuWorld is out!
+743,0xCA660,829024,utf16,4,14,7,code_literal,ニューワールド,NuWorld
+744,0xCA854,829524,utf16,4,36,18,code_literal,ドリームプレイヤーが発売されました。,DreamPlyr is out!
+745,0xCA8B2,829618,utf16,4,18,9,code_literal,ドリームプレイヤー,DreamPlyr
+746,0xCAAAA,830122,utf16,4,30,15,code_literal,ニューゲームが発売されました。,NuGame is out!
+747,0xCAB02,830210,utf16,4,12,6,code_literal,ニューゲーム,NuGame
+748,0xCACF6,830710,utf16,4,20,10,code_literal,名前を入れてください,Your name.
+749,0xCBBDA,834522,utf16,4,24,12,code_literal,１億台以内にしてください,Max 100M.
+750,0xCBCA6,834726,utf16,4,24,12,code_literal,１億円以内にしてください,Max 100M Y.
+751,0xCC376,836470,utf16,4,2,1,code_literal,円,Y
+752,0xCF648,849480,utf16,4,22,11,code_literal,ロールプレイングゲーム,RPG
+753,0xCF728,849704,utf16,4,22,11,code_literal,シュミレーションゲーム,Simulation
+754,0xCF790,849808,utf16,4,20,10,code_literal,シューティングゲーム,Shooter
+755,0xCF7F6,849910,utf16,4,16,8,code_literal,アクションゲーム,Action
+756,0xCF858,850008,utf16,4,16,8,code_literal,レーシングゲーム,Racing
+757,0xCF8BA,850106,utf16,4,20,10,code_literal,アドベンチャーゲーム,Adventure
+758,0xCF920,850208,utf16,4,16,8,code_literal,ボクシングゲーム,Boxing
+759,0xCF982,850306,utf16,4,14,7,code_literal,サッカーゲーム,Soccer
+760,0xCF9E2,850402,utf16,4,12,6,code_literal,テニスゲーム,Tennis
+761,0xCFA40,850496,utf16,4,12,6,code_literal,ゴルフゲーム,Golf
+762,0xCFA9E,850590,utf16,4,14,7,code_literal,プロレスゲーム,Wrestle
+763,0xCFAFE,850686,utf16,4,22,11,code_literal,バスケットボールゲーム,Basketball
+764,0xCFB66,850790,utf16,4,20,10,code_literal,アイスホッケーゲーム,Ice Hockey
+765,0xCFBCC,850892,utf16,4,16,8,code_literal,ビリヤードゲーム,Pool
+766,0xCFC2E,850990,utf16,4,14,7,code_literal,パチンコゲーム,Pachi
+767,0xCFC8E,851086,utf16,4,14,7,code_literal,パチスロゲーム,Slots
+768,0xCFCEE,851182,utf16,4,12,6,code_literal,パズルゲーム,Puzzle
+769,0xCFD4C,851276,utf16,4,12,6,code_literal,クイズゲーム,Quiz
+770,0xCFDAA,851370,utf16,4,12,6,code_literal,ボードゲーム,Board
+771,0xCFE08,851464,utf16,4,20,10,code_literal,競馬シュミレーション,Horse Race
+772,0xCFE6E,851566,utf16,4,20,10,code_literal,歴史シュミレーション,Hist. Sim
+773,0xCFED4,851668,utf16,4,20,10,code_literal,格闘シュミレーション,Fight Sim
+774,0xCFF3A,851770,utf16,4,10,5,code_literal,野球ゲーム,Base
+775,0xCFF96,851862,utf16,4,10,5,code_literal,将棋ゲーム,Shogi
+776,0xCFFF2,851954,utf16,4,10,5,code_literal,釣りゲーム,Fish
+777,0xD004E,852046,utf16,4,10,5,code_literal,麻雀ゲーム,Mahj.
+778,0xD00AA,852138,utf16,4,10,5,code_literal,囲碁ゲーム,Go
+779,0xD05A4,853412,utf16,4,22,11,code_literal,ロールプレイングゲーム,RPG
+780,0xD0684,853636,utf16,4,22,11,code_literal,シュミレーションゲーム,Simulation
+781,0xD06EC,853740,utf16,4,20,10,code_literal,シューティングゲーム,Shooter
+782,0xD0752,853842,utf16,4,16,8,code_literal,アクションゲーム,Action
+783,0xD07B4,853940,utf16,4,16,8,code_literal,レーシングゲーム,Racing
+784,0xD0816,854038,utf16,4,20,10,code_literal,アドベンチャーゲーム,Adventure
+785,0xD087C,854140,utf16,4,16,8,code_literal,ボクシングゲーム,Boxing
+786,0xD08DE,854238,utf16,4,14,7,code_literal,サッカーゲーム,Soccer
+787,0xD093E,854334,utf16,4,12,6,code_literal,テニスゲーム,Tennis
+788,0xD099C,854428,utf16,4,12,6,code_literal,ゴルフゲーム,Golf
+789,0xD09FA,854522,utf16,4,14,7,code_literal,プロレスゲーム,Wrestle
+790,0xD0A5A,854618,utf16,4,22,11,code_literal,バスケットボールゲーム,Basketball
+791,0xD0AC2,854722,utf16,4,20,10,code_literal,アイスホッケーゲーム,Ice Hockey
+792,0xD0B28,854824,utf16,4,16,8,code_literal,ビリヤードゲーム,Pool
+793,0xD0B8A,854922,utf16,4,14,7,code_literal,パチンコゲーム,Pachi
+794,0xD0BEA,855018,utf16,4,14,7,code_literal,パチスロゲーム,Slots
+795,0xD0C4A,855114,utf16,4,12,6,code_literal,パズルゲーム,Puzzle
+796,0xD0CA8,855208,utf16,4,12,6,code_literal,クイズゲーム,Quiz
+797,0xD0D06,855302,utf16,4,12,6,code_literal,ボードゲーム,Board
+798,0xD0D64,855396,utf16,4,20,10,code_literal,競馬シュミレーション,Horse Race
+799,0xD0DCA,855498,utf16,4,20,10,code_literal,歴史シュミレーション,Hist. Sim
+800,0xD0E30,855600,utf16,4,20,10,code_literal,格闘シュミレーション,Fight Sim
+801,0xD0E96,855702,utf16,4,10,5,code_literal,野球ゲーム,Base
+802,0xD0EF2,855794,utf16,4,10,5,code_literal,将棋ゲーム,Shogi
+803,0xD0F4E,855886,utf16,4,10,5,code_literal,釣りゲーム,Fish
+804,0xD0FAA,855978,utf16,4,10,5,code_literal,麻雀ゲーム,Mahj.
+805,0xD1006,856070,utf16,4,10,5,code_literal,囲碁ゲーム,Go
+806,0xD10E8,856296,utf16,4,30,15,code_literal,魁!!男塾 By 宮下 あきら,Otokojuku/Miya
+807,0xD1188,856456,utf16,4,42,21,code_literal,新世紀エヴァンゲリオン By GAINAX,Evangelion By GAINAX
+808,0xD1238,856632,utf16,4,38,19,code_literal,渚カヲル 1996/8/7/21:51,Kaw 1996/8/7/21:51
+809,0xD12D8,856792,utf16,4,24,12,code_literal,モンモンモン Byつの丸,MonMon/Tsuno
+810,0xD1374,856948,utf16,4,36,18,code_literal,碇シンジ 葛城ミサト 西暦2015年,Shinji Misato 2015
+811,0xD1412,857106,utf16,4,28,14,code_literal,セカンドインパクト2000年,2ndImpact 2000
+812,0xD14AC,857260,utf16,4,52,26,code_literal,MADARA BTOTHERS 転生編 By田島昭宇,MADARA BTOTHERS/Tajima
+813,0xD1636,857654,utf16,4,40,20,code_literal,こちら葛飾区亀有公園前派出所  秋元 治,Kochikame Akimoto
+814,0xD16DA,857818,utf16,4,16,8,code_literal,くねくねもくそん,KuneMoku
+815,0xD1768,857960,utf16,4,32,16,code_literal,らんま１／２ 作者 高橋 留美子,Ranma1/2 Rumiko
+816,0xD18BE,858302,utf16,4,30,15,code_literal,人類補完計画 Nerv 15歳,Nerv Plan 15yo
+817,0xD1964,858468,utf16,4,30,15,code_literal,バーチャファイター３ SEGA,VF3 SEGA
+818,0xD1A10,858640,utf16,4,66,33,code_literal,ＮｅｗＴｙｐｅ 590円 Evangelion 映画化 カードダス,NewType 590yen Eva movie Carddass
+819,0xD1AC8,858824,utf16,4,20,10,code_literal,少年エース 390円,Ace 390Y
+820,0xD1BFA,859130,utf16,4,34,17,code_literal,すごいよマサルさん   うすた京介,Masaru-san/Usuta
+821,0xD1C92,859282,utf16,4,28,14,code_literal,週刊少年ジャンプ   集英社,Jump/Shueisha
+822,0xD1D2C,859436,utf16,4,76,38,code_literal,角川書店   MADARA BROTHERS EVANGELION etc.,Kadokawa MADARA BROTHERS EVANGELION
+823,0xD1DF2,859634,utf16,4,46,23,code_literal,魍魎戦記マダラ Best of year /3,Madara Best of year /3
+824,0xD1F24,859940,utf16,4,80,40,code_literal,ゲーム発展途上国を今週に送ってBy Tech小林 1996/9/17/23:24,GameDev sent By TechKoba 1996/9/17/23:24
+825,0xD1FEE,860142,utf16,4,96,48,code_literal,ゲーム発展途上国 封印 1996/10/1/15:34 Eva MAD Bro 3*3 END ,GameDev sealed 1996/10/1/15:34 Eva MAD 3*3 END 
+826,0xD2148,860488,utf16,4,8,4,code_literal,社員解雇,Fire
+827,0xD216C,860524,utf16,4,14,7,code_literal,を解雇しますか,Fire?
+828,0xD3234,864820,utf16,4,22,11,code_literal,ロールプレイングゲーム,RPG
+829,0xD3330,865072,utf16,4,22,11,code_literal,シュミレーションゲーム,Simulation
+830,0xD33A6,865190,utf16,4,20,10,code_literal,シューティングゲーム,Shooter
+831,0xD341A,865306,utf16,4,16,8,code_literal,アクションゲーム,Action
+832,0xD348A,865418,utf16,4,16,8,code_literal,レーシングゲーム,Racing
+833,0xD34FA,865530,utf16,4,20,10,code_literal,アドベンチャーゲーム,Adventure
+834,0xD356E,865646,utf16,4,16,8,code_literal,ボクシングゲーム,Boxing
+835,0xD35DE,865758,utf16,4,14,7,code_literal,サッカーゲーム,Soccer
+836,0xD364C,865868,utf16,4,12,6,code_literal,テニスゲーム,Tennis
+837,0xD36B8,865976,utf16,4,12,6,code_literal,ゴルフゲーム,Golf
+838,0xD3724,866084,utf16,4,14,7,code_literal,プロレスゲーム,Wrestle
+839,0xD3792,866194,utf16,4,22,11,code_literal,バスケットボールゲーム,Basketball
+840,0xD3808,866312,utf16,4,20,10,code_literal,アイスホッケーゲーム,Ice Hockey
+841,0xD387C,866428,utf16,4,16,8,code_literal,ビリヤードゲーム,Pool
+842,0xD38EC,866540,utf16,4,14,7,code_literal,パチンコゲーム,Pachi
+843,0xD395A,866650,utf16,4,14,7,code_literal,パチスロゲーム,Slots
+844,0xD39C8,866760,utf16,4,12,6,code_literal,パズルゲーム,Puzzle
+845,0xD3A34,866868,utf16,4,12,6,code_literal,クイズゲーム,Quiz
+846,0xD3AA0,866976,utf16,4,12,6,code_literal,ボードゲーム,Board
+847,0xD3B0C,867084,utf16,4,20,10,code_literal,競馬シュミレーション,Horse Race
+848,0xD3B80,867200,utf16,4,20,10,code_literal,歴史シュミレーション,Hist. Sim
+849,0xD3BF4,867316,utf16,4,20,10,code_literal,格闘シュミレーション,Fight Sim
+850,0xD3C68,867432,utf16,4,10,5,code_literal,野球ゲーム,Base
+851,0xD3CD2,867538,utf16,4,10,5,code_literal,将棋ゲーム,Shogi
+852,0xD3D3C,867644,utf16,4,10,5,code_literal,釣りゲーム,Fish
+853,0xD3DA6,867750,utf16,4,10,5,code_literal,麻雀ゲーム,Mahj.
+854,0xD3E10,867856,utf16,4,10,5,code_literal,囲碁ゲーム,Go
+855,0xD40F0,868592,utf16,4,20,10,code_literal,３Ｄアクションゲーム,3D Action
+856,0xD4164,868708,utf16,4,26,13,code_literal,３Ｄｼｭｰﾃｨﾝｸﾞゲーム,3D Shooter
+857,0xD41DE,868830,utf16,4,20,10,code_literal,３Ｄレーシングゲーム,3D Racing
+858,0xD4252,868946,utf16,4,14,7,code_literal,３Ｄ格闘ゲーム,3DFight
+859,0xD42C0,869056,utf16,4,20,10,code_literal,フライトシュミレータ,Flight Sim
+860,0xEB104,962820,utf16,4,2,1,code_literal,万,万
+861,0xEB18A,962954,utf16,4,2,1,code_literal,万,万
+862,0xEB210,963088,utf16,4,2,1,code_literal,万,万
+863,0xEB296,963222,utf16,4,2,1,code_literal,万,万
+864,0xEB402,963586,utf16,4,2,1,code_literal,億,億
+865,0xEB428,963624,utf16,4,2,1,code_literal,万,万
+866,0xEB582,963970,utf16,4,2,1,code_literal,億,億
+867,0xEB5A8,964008,utf16,4,2,1,code_literal,万,万
+868,0xEB706,964358,utf16,4,2,1,code_literal,億,億
+869,0xEB72C,964396,utf16,4,2,1,code_literal,万,万
+870,0xEB88A,964746,utf16,4,2,1,code_literal,億,億
+871,0xEB8B0,964784,utf16,4,2,1,code_literal,万,万
+872,0xEBA96,965270,utf16,4,2,1,code_literal,兆,兆
+873,0xEBABC,965308,utf16,4,2,1,code_literal,億,億
+874,0xEBAE2,965346,utf16,4,2,1,code_literal,万,万
+875,0xEBCCC,965836,utf16,4,2,1,code_literal,兆,兆
+876,0xEBCF2,965874,utf16,4,2,1,code_literal,億,億
+877,0xEBD18,965912,utf16,4,2,1,code_literal,万,万
+878,0xEBF02,966402,utf16,4,2,1,code_literal,兆,兆
+879,0xEBF28,966440,utf16,4,2,1,code_literal,億,億
+880,0xEBF4E,966478,utf16,4,2,1,code_literal,万,万
+881,0xEC106,966918,utf16,4,2,1,code_literal,万,万
+882,0xEC190,967056,utf16,4,2,1,code_literal,万,万
+883,0xEC21A,967194,utf16,4,2,1,code_literal,万,万
+884,0xEC2A4,967332,utf16,4,2,1,code_literal,万,万
+885,0xEC414,967700,utf16,4,2,1,code_literal,億,億
+886,0xEC43A,967738,utf16,4,2,1,code_literal,万,万
+887,0xEC598,968088,utf16,4,2,1,code_literal,億,億
+888,0xEC5BE,968126,utf16,4,2,1,code_literal,万,万
+889,0xEC720,968480,utf16,4,2,1,code_literal,億,億
+890,0xEC746,968518,utf16,4,2,1,code_literal,万,万
+891,0xEC8A8,968872,utf16,4,2,1,code_literal,億,億
+892,0xEC8CE,968910,utf16,4,2,1,code_literal,万,万
+893,0xECAB8,969400,utf16,4,2,1,code_literal,兆,兆
+894,0xECADE,969438,utf16,4,2,1,code_literal,億,億
+895,0xECB04,969476,utf16,4,2,1,code_literal,万,万
+896,0xECCF2,969970,utf16,4,2,1,code_literal,兆,兆
+897,0xECD18,970008,utf16,4,2,1,code_literal,億,億
+898,0xECD3E,970046,utf16,4,2,1,code_literal,万,万
+899,0xECF2C,970540,utf16,4,2,1,code_literal,兆,兆
+900,0xECF52,970578,utf16,4,2,1,code_literal,億,億
+901,0xECF78,970616,utf16,4,2,1,code_literal,万,万
+902,0xED01E,970782,utf16,4,14,7,code_literal,スーパーテニス,SupTenn
+903,0xED048,970824,utf16,4,12,6,code_literal,へニックス社,Henix
+904,0xED146,971078,utf16,4,10,5,code_literal,もくそん社,Moku
+905,0xED20A,971274,utf16,4,12,6,code_literal,バーバの伝説,Baba
+906,0xED232,971314,utf16,4,8,4,code_literal,バーバ社,Baba
+907,0xED2F4,971508,utf16,4,18,9,code_literal,スーパー野球'88,SBase'88
+908,0xED322,971554,utf16,4,22,11,code_literal,Close Book社,CloseBook
+909,0xED3F2,971762,utf16,4,16,8,code_literal,アイアンファイト,IronFist
+910,0xED41E,971806,utf16,4,14,7,code_literal,OGIGIN社,OGIGIN
+911,0xED4E6,972006,utf16,4,8,4,code_literal,街角戦士,Duel
+912,0xED50A,972042,utf16,4,16,8,code_literal,（株）ホライゾン,Horizon
+913,0xED60A,972298,utf16,4,10,5,code_literal,オテントウ,Oten
+914,0xED7B8,972728,utf16,4,16,8,code_literal,ホーススタリオン,Stallion
+915,0xED8AC,972972,utf16,4,10,5,code_literal,ヒットマン,Hitmn
+916,0xED8D2,973010,utf16,4,14,7,code_literal,ゲームＴＩＭＥ,GamTIME
+917,0xED99A,973210,utf16,4,14,7,code_literal,バイオクエスト,BioQst
+918,0xEDA8A,973450,utf16,4,8,4,code_literal,海の達人,Dive
+919,0xEDAAE,973486,utf16,4,16,8,code_literal,ハード&ソフト社,H&S Corp
+920,0xEDB78,973688,utf16,4,16,8,code_literal,ボーンクラッシュ,BoneCrsh
+921,0xEDD62,974178,utf16,4,18,9,code_literal,くるくるレーシング,SpinRace
+922,0xEDD90,974224,utf16,4,14,7,code_literal,ハードソフト社,HrdSoft
+923,0xEDE58,974424,utf16,4,8,4,code_literal,江戸経済,Edo
+924,0xEDE7C,974460,utf16,4,8,4,code_literal,バーバ社,Baba
+925,0xEDF40,974656,utf16,4,10,5,code_literal,パイロット,Pilot
+926,0xEDF66,974694,utf16,4,14,7,code_literal,ペガサスソフト,PegSoft
+927,0xEE02E,974894,utf16,4,18,9,code_literal,ペガサス壱-弐-参,Peg1-2-3
+928,0xEE05C,974940,utf16,4,14,7,code_literal,ペガサスソフト,PegSoft
+929,0xEE226,975398,utf16,4,8,4,code_literal,デパート,Mall
+930,0xEE24A,975434,utf16,4,20,10,code_literal,Enjoyable社,Enjoyable
+931,0xEE31A,975642,utf16,4,8,4,code_literal,アパート,Flat
+932,0xEE33E,975678,utf16,4,20,10,code_literal,Enjoyable社,Enjoyable
+933,0xEE40C,975884,utf16,4,8,4,code_literal,スパーク,Zap
+934,0xEE430,975920,utf16,4,20,10,code_literal,Enjoyable社,Enjoyable
+935,0xEE5F2,976370,utf16,4,12,6,code_literal,スカイバーバ,SkyBab
+936,0xEE61A,976410,utf16,4,8,4,code_literal,バーバ社,Baba
+937,0xEE7E6,976870,utf16,4,10,5,code_literal,本能寺の変,Coup!
+938,0xEE80C,976908,utf16,4,10,5,code_literal,歴史研究社,Histo
+939,0xEE8D0,977104,utf16,4,12,6,code_literal,テレビジョン,TV Set
+940,0xEE8F8,977144,utf16,4,14,7,code_literal,ペガサスソフト,PegSoft
+941,0xEE9C0,977344,utf16,4,16,8,code_literal,ビクトリーホース,WinHorse
+942,0xEEAE6,977638,utf16,4,6,3,code_literal,五重塔,Pag
+943,0xEEBA6,977830,utf16,4,12,6,code_literal,侵略者ゲーム,Invade
+944,0xEEBCE,977870,utf16,4,6,3,code_literal,帯刀社,Tai
+945,0xEECC8,978120,utf16,4,16,8,code_literal,AbcDefE社,AbcDefE
+946,0xEED92,978322,utf16,4,14,7,code_literal,空手ファイター,Karate!
+947,0xEEDBC,978364,utf16,4,16,8,code_literal,CAPTION社,CAPTION
+948,0xEEE86,978566,utf16,4,14,7,code_literal,ピラミッド探検,Pyramid
+949,0xEEEB0,978608,utf16,4,16,8,code_literal,CAPTION社,CAPTION
+950,0xEEF7C,978812,utf16,4,14,7,code_literal,カルテューシュ,Kartush
+951,0xEEFA6,978854,utf16,4,6,3,code_literal,塚田社,Tsu
+952,0xEF068,979048,utf16,4,10,5,code_literal,甲冑軍隊蟻,Ants!
+953,0xEF08E,979086,utf16,4,6,3,code_literal,塚田社,Tsu
+954,0xEF150,979280,utf16,4,8,4,code_literal,スコープ,Scop
+955,0xEF174,979316,utf16,4,8,4,code_literal,バーバ社,Baba
+956,0xF388E,997518,utf16,4,8,4,code_literal,もくそん,Moku
+957,0xF3D0A,998666,utf16,4,24,12,code_literal,パーソナルコンピューター,PersonalPC
+958,0xF3E1C,998940,utf16,4,22,11,code_literal,スーパーコンピューター,SuperComp
+959,0xF4058,999512,utf16,4,34,17,code_literal,既存のﾌｧｲﾙを上書きしますか ?,Overwrite file?
+960,0xF6A46,1010246,utf16,4,4,2,code_literal,無題,--
+961,0xF6A6E,1010286,utf16,4,70,35,code_literal,ﾌｧｲﾙを閉じるときにｴﾗｰが発生しました。もう一度実行してください。,Error closing file. Try again.
+962,0xFA0C0,1024192,utf16,4,22,11,code_literal,ファイル読み込みエラー,Load error.
+963,0xFA0F0,1024240,utf16,4,78,39,code_literal,このﾌｧｲﾙはゲーム発展途上国Version1.10のﾌｧｲﾙではありません。,Not a Game Dev Version1.10 file.
+964,0xFA2CE,1024718,utf16,4,10,5,code_literal,土井 墨吉,Doi
+965,0xFA3D8,1024984,utf16,4,10,5,code_literal,山本 竜馬,Ryoma
+966,0xFA4E2,1025250,utf16,4,10,5,code_literal,川端 安成,Yasu
+967,0xFA5EC,1025516,utf16,4,10,5,code_literal,荷志 数彦,Kazu
+968,0xFA6F6,1025782,utf16,4,10,5,code_literal,塚田 太郎,Taro
+969,0xFA800,1026048,utf16,4,12,6,code_literal,山川 仁太郎,Jinta
+970,0xFA90C,1026316,utf16,4,10,5,code_literal,山田 太郎,Taro
+971,0xFAA16,1026582,utf16,4,10,5,code_literal,山根 一美,Kazu
+972,0xFAB20,1026848,utf16,4,10,5,code_literal,木村 俊行,Toshi
+973,0xFAC2A,1027114,utf16,4,10,5,code_literal,三田 幹男,Mikio
+974,0xFAD34,1027380,utf16,4,8,4,code_literal,田代 治,Osa
+975,0xFAE3C,1027644,utf16,4,10,5,code_literal,佐伯 直也,Naoya
+976,0xFAF46,1027910,utf16,4,10,5,code_literal,龍田 直樹,Naoki
+977,0xFB050,1028176,utf16,4,8,4,code_literal,草塚 弘,Hiro
+978,0xFB158,1028440,utf16,4,8,4,code_literal,高橋 鈍,Don
+979,0xFB260,1028704,utf16,4,10,5,code_literal,山上 下川,Shimo
+980,0xFB36A,1028970,utf16,4,10,5,code_literal,雲上 昭三,Shozo
+981,0xFB474,1029236,utf16,4,8,4,code_literal,仲原 茂,Shig
+982,0xFB57C,1029500,utf16,4,8,4,code_literal,矢尾 博,Yao
+983,0xFB684,1029764,utf16,4,20,10,code_literal,ｼﾞｬﾝｸﾞﾙ 小野,Jungle Ono
+984,0xFB798,1030040,utf16,4,10,5,code_literal,佐藤 邦夫,Kunio
+985,0xFB8A2,1030306,utf16,4,10,5,code_literal,木村 允一,Ichi
+986,0xFB9AC,1030572,utf16,4,10,5,code_literal,赤井 鳶尾,Tobio
+987,0xFBAB6,1030838,utf16,4,8,4,code_literal,福田 茂,Fuku
+988,0xFBBBE,1031102,utf16,4,10,5,code_literal,永松 一項,Matsu
+989,0xFBCC8,1031368,utf16,4,8,4,code_literal,山崎 努,Tomu
+990,0xFBDD0,1031632,utf16,4,10,5,code_literal,藤沢 宏昌,Fuji
+991,0xFBEDA,1031898,utf16,4,10,5,code_literal,和田 鉄也,Tetsu
+992,0xFBFE4,1032164,utf16,4,10,5,code_literal,飯塚 大輔,Iizu
+993,0xFC0EE,1032430,utf16,4,8,4,code_literal,吉日 剛,Yosh
+994,0xFC1F6,1032694,utf16,4,8,4,code_literal,都築 直,Nao
+995,0xFC2FE,1032958,utf16,4,10,5,code_literal,山田 平助,Hei
+996,0xFC408,1033224,utf16,4,10,5,code_literal,水戸 光夫,Mito
+997,0xFC512,1033490,utf16,4,10,5,code_literal,日嘉 隆夫,Taka
+998,0xFC61C,1033756,utf16,4,10,5,code_literal,加藤 松吉,Kato
+999,0xFC726,1034022,utf16,4,10,5,code_literal,花島 五郎,Goro
+1000,0xFC830,1034288,utf16,4,10,5,code_literal,小蔵 圭輔,Kei
+1001,0xFC93A,1034554,utf16,4,14,7,code_literal,河野 燐太郎 ,Rintaro
+1002,0xFCA48,1034824,utf16,4,12,6,code_literal,上京 長一 ,Chou
+1003,0xFCB54,1035092,utf16,4,10,5,code_literal,笹田 大介,Sasa
+1004,0xFCC5E,1035358,utf16,4,10,5,code_literal,宮本 善哉,Miya
+1005,0xFCD68,1035624,utf16,4,14,7,code_literal,楠見 ぴょん太,Pyonta
+1006,0xFCE76,1035894,utf16,4,8,4,code_literal,関 史伸,Seki
+1007,0xFCF7E,1036158,utf16,4,12,6,code_literal,佐々木 未来,Mirai
+1008,0xFD08A,1036426,utf16,4,12,6,code_literal,宮本 小次郎,Kojiro
+1009,0xFD196,1036694,utf16,4,10,5,code_literal,竹内 剥蹴,Take
+1010,0xFD2A0,1036960,utf16,4,10,5,code_literal,山田 太十,Tato
+1011,0xFD3AA,1037226,utf16,4,10,5,code_literal,本田 隆介,Honda
+1012,0xFD4B4,1037492,utf16,4,8,4,code_literal,本宮 博,Moto
+1013,0xFD5BC,1037756,utf16,4,10,5,code_literal,伊藤 弘文,Ito
+1014,0xFD6C6,1038022,utf16,4,10,5,code_literal,萩原 敏明,Hagi
+1015,0xFD7D0,1038288,utf16,4,10,5,code_literal,阿部 次郎,Jiro
+1016,0xFD8DA,1038554,utf16,4,10,5,code_literal,坂田 直也,Saka
+1017,0xFD9E4,1038820,utf16,4,8,4,code_literal,北謙 治,Kita
+1018,0xFDAEC,1039084,utf16,4,8,4,code_literal,村尾 厚,Atsu
+1019,0xFDBF4,1039348,utf16,4,10,5,code_literal,松尾 和己,Matsu
+1020,0xFDCFE,1039614,utf16,4,10,5,code_literal,鈴木 昭彦,Suzu
+1021,0xFDE08,1039880,utf16,4,10,5,code_literal,照井 啓吾,Keigo
+1022,0xFDF12,1040146,utf16,4,10,5,code_literal,青木 広吉,Aoki
+1023,0xFE01C,1040412,utf16,4,10,5,code_literal,中川 良介,Naka
+1024,0xFE126,1040678,utf16,4,10,5,code_literal,岡本 藤丸,Oka
+1025,0xFE230,1040944,utf16,4,10,5,code_literal,吉川 慶事,Kei
+1026,0xFE33A,1041210,utf16,4,10,5,code_literal,横山 穂高,Yoko
+1027,0xFE444,1041476,utf16,4,10,5,code_literal,須藤 一典,Sudo
+1028,0xFE54E,1041742,utf16,4,10,5,code_literal,南川 北西,Mina
+1029,0xFE658,1042008,utf16,4,10,5,code_literal,葛飾 北策,Hoku
+1030,0xFE762,1042274,utf16,4,10,5,code_literal,鈴木 壱尾,Ichio
+1031,0xFE86C,1042540,utf16,4,10,5,code_literal,野日 みね,Mine
+1032,0xFE976,1042806,utf16,4,10,5,code_literal,宮下 哲夫,Tetsu
+1033,0xFEA80,1043072,utf16,4,8,4,code_literal,織田 勝,Oda
+1034,0xFEB88,1043336,utf16,4,8,4,code_literal,倉又 進,Kura
+1035,0xFEC90,1043600,utf16,4,10,5,code_literal,古池 千晶,Aki
+1036,0xFED9A,1043866,utf16,4,10,5,code_literal,村田 安弘,Yasu
+1037,0xFEEA4,1044132,utf16,4,10,5,code_literal,島崎 智也,Shima
+1038,0xFEFAE,1044398,utf16,4,12,6,code_literal,佐々木 公成,Sasaki
+1039,0xFF0BA,1044666,utf16,4,10,5,code_literal,田中 智宏,Tomo
+1040,0xFF1C4,1044932,utf16,4,10,5,code_literal,川端 一也,Kawa
+1041,0xFF2CE,1045198,utf16,4,10,5,code_literal,千葉 繁治,Chiba
+1042,0xFF3D8,1045464,utf16,4,10,5,code_literal,唐代 朱籍,Kara
+1043,0xFF4E2,1045730,utf16,4,10,5,code_literal,横賃 一宏,Kazu
+1044,0xFF5EC,1045996,utf16,4,10,5,code_literal,田中 弘明,Hiro
+1045,0xFF6F6,1046262,utf16,4,8,4,code_literal,伏姫 光,Hime
+1046,0xFF7FE,1046526,utf16,4,10,5,code_literal,鈴原 謙介,Ken
+1047,0xFF908,1046792,utf16,4,10,5,code_literal,関田 隆文,Seki
+1048,0xFFA12,1047058,utf16,4,8,4,code_literal,木村 治,Osa
+1049,0xFFB1A,1047322,utf16,4,10,5,code_literal,四谷 恭平,Yotsu
+1050,0xFFC24,1047588,utf16,4,10,5,code_literal,塚本 達彦,Tatsu
+1051,0xFFD2E,1047854,utf16,4,10,5,code_literal,友部 宣弘,Tomo
+1052,0xFFE38,1048120,utf16,4,10,5,code_literal,短井 弘美,Hiro
+1053,0xFFF42,1048386,utf16,4,12,6,code_literal,塚田 賢太郎,Kenta
+1054,0x10004E,1048654,utf16,4,10,5,code_literal,緒方 直哉,Ogata
+1055,0x100158,1048920,utf16,4,10,5,code_literal,幸長 敬己,Yuki
+1056,0x100262,1049186,utf16,4,12,6,code_literal,富田 富美男,Fumio
+1057,0x10036E,1049454,utf16,4,10,5,code_literal,三井 澄人,Mitsu
+1058,0x100478,1049720,utf16,4,10,5,code_literal,加藤 隆博,Taka
+1059,0x100582,1049986,utf16,4,10,5,code_literal,鈴木 洋平,Yohei
+1060,0x10068C,1050252,utf16,4,10,5,code_literal,毛利 基鳥,Mori
+1061,0x100796,1050518,utf16,4,12,6,code_literal,田中 田吾作,Gosaku
+1062,0x1008A2,1050786,utf16,4,10,5,code_literal,日暮 緒着,Higur
+1063,0x1009AC,1051052,utf16,4,10,5,code_literal,高徳 秋興,Taka
+1064,0x100BB4,1051572,utf16,4,16,8,code_literal,バイオクエスト２,BioQst 2
+1065,0x100D4E,1051982,utf16,4,14,7,code_literal,バーバの伝説２,Baba 2
+1066,0x100D78,1052024,utf16,4,8,4,code_literal,バーバ社,Baba
+1067,0x100EE0,1052384,utf16,4,14,7,code_literal,激 将棋の極意,ShogiX
+1068,0x100F0A,1052426,utf16,4,10,5,code_literal,もくそん社,Moku
+1069,0x101074,1052788,utf16,4,20,10,code_literal,スーパーオセロ'８８,Othello88
+1070,0x1010A4,1052836,utf16,4,12,6,code_literal,オセロ研究社,Othel.
+1071,0x1013B2,1053618,utf16,4,18,9,code_literal,スーパー草野球８８,SandLot88
+1072,0x1013E0,1053664,utf16,4,10,5,code_literal,オテントウ,Oten
+1073,0x10154C,1054028,utf16,4,10,5,code_literal,街角戦士２,Duel2
+1074,0x101572,1054066,utf16,4,16,8,code_literal,（株）ホライゾン,Horizon
+1075,0x1016E4,1054436,utf16,4,18,9,code_literal,モンゴル帝国の逆襲,MongolBk
+1076,0x101712,1054482,utf16,4,14,7,code_literal,株式会社 鴻池,Konoike
+1077,0x101882,1054850,utf16,4,10,5,code_literal,大化の改新,Taika
+1078,0x1018A8,1054888,utf16,4,14,7,code_literal,株式会社 鴻池,Konoike
+1079,0x101A16,1055254,utf16,4,12,6,code_literal,パソコン一揆,PCRiot
+1080,0x101A3E,1055294,utf16,4,16,8,code_literal,New Art社,New Art
+1081,0x101BB0,1055664,utf16,4,8,4,code_literal,桃山文化,Momo
+1082,0x101BD4,1055700,utf16,4,14,7,code_literal,株式会社 鴻池,Konoike
+1083,0x101D44,1056068,utf16,4,16,8,code_literal,The 鎌倉幕府,Kamakura
+1084,0x101D70,1056112,utf16,4,14,7,code_literal,株式会社 鴻池,Konoike
+1085,0x101EE0,1056480,utf16,4,12,6,code_literal,大化の改新２,Taika2
+1086,0x101F08,1056520,utf16,4,14,7,code_literal,株式会社 鴻池,Konoike
+1087,0x102078,1056888,utf16,4,10,5,code_literal,新石器時代,Stone
+1088,0x10209E,1056926,utf16,4,14,7,code_literal,株式会社 鴻池,Konoike
+1089,0x10220E,1057294,utf16,4,14,7,code_literal,伊達正宗の野望,DateMas
+1090,0x102238,1057336,utf16,4,14,7,code_literal,株式会社 鴻池,Konoike
+1091,0x1023A8,1057704,utf16,4,14,7,code_literal,バーバの伝説３,Baba 3
+1092,0x1023D2,1057746,utf16,4,8,4,code_literal,バーバ社,Baba
+1093,0x10253A,1058106,utf16,4,14,7,code_literal,ゴライアス戦記,Goliath
+1094,0x102564,1058148,utf16,4,8,4,code_literal,バーバ社,Baba
+1095,0x1026CE,1058510,utf16,4,10,5,code_literal,ローマ帝国,Rome
+1096,0x1026F4,1058548,utf16,4,8,4,code_literal,バーバ社,Baba
+1097,0x10285E,1058910,utf16,4,12,6,code_literal,ブルースカイ,BluSky
+1098,0x102886,1058950,utf16,4,8,4,code_literal,バーバ社,Baba
+1099,0x1029EE,1059310,utf16,4,16,8,code_literal,イン ザ スカイ,InTheSky
+1100,0x102A1A,1059354,utf16,4,8,4,code_literal,バーバ社,Baba
+1101,0x102B84,1059716,utf16,4,10,5,code_literal,ポテロング,Potel
+1102,0x102BAA,1059754,utf16,4,8,4,code_literal,バーバ社,Baba
+1103,0x102D12,1060114,utf16,4,12,6,code_literal,ポテロング２,Potel2
+1104,0x102D3A,1060154,utf16,4,8,4,code_literal,バーバ社,Baba
+1105,0x102EA4,1060516,utf16,4,12,6,code_literal,ポテロング３,Potel3
+1106,0x102ECC,1060556,utf16,4,8,4,code_literal,バーバ社,Baba
+1107,0x103036,1060918,utf16,4,12,6,code_literal,ポテロング４,Potel4
+1108,0x10305E,1060958,utf16,4,8,4,code_literal,バーバ社,Baba
+1109,0x1031C8,1061320,utf16,4,10,5,code_literal,神社坊主伝,Monk
+1110,0x1031EE,1061358,utf16,4,6,3,code_literal,緑茶社,Tea
+1111,0x103354,1061716,utf16,4,16,8,code_literal,ゲートボール９０,GateBl90
+1112,0x103380,1061760,utf16,4,10,5,code_literal,もくそん社,Moku
+1113,0x1034EA,1062122,utf16,4,16,8,code_literal,ゲートボール９２,GateBl92
+1114,0x103516,1062166,utf16,4,10,5,code_literal,もくそん社,Moku
+1115,0x103680,1062528,utf16,4,12,6,code_literal,The 宇宙,Space
+1116,0x103814,1062932,utf16,4,8,4,code_literal,くねくね,Wavy
+1117,0x103838,1062968,utf16,4,10,5,code_literal,もくそん社,Moku
+1118,0x1039A2,1063330,utf16,4,10,5,code_literal,くねくね２,Wavy2
+1119,0x1039C8,1063368,utf16,4,10,5,code_literal,もくそん社,Moku
+1120,0x103B34,1063732,utf16,4,16,8,code_literal,バンジージャンプ,Bungee
+1121,0x103B60,1063776,utf16,4,10,5,code_literal,もくそん社,Moku
+1122,0x103CCC,1064140,utf16,4,18,9,code_literal,バンジージャンプ２,Bungee 2
+1123,0x103CFA,1064186,utf16,4,10,5,code_literal,もくそん社,Moku
+1124,0x103E9C,1064604,utf16,4,14,7,code_literal,ＡｒｔＤｏｇ社,ArtDog
+1125,0x10403A,1065018,utf16,4,14,7,code_literal,ＡｒｔＤｏｇ社,ArtDog
+1126,0x1041AA,1065386,utf16,4,12,6,code_literal,高層ビル物語,Tower
+1127,0x10434A,1065802,utf16,4,14,7,code_literal,高層ビル物語２,Tower 2
+1128,0x1044EC,1066220,utf16,4,14,7,code_literal,高層ビル物語３,Tower 3
+1129,0x10468E,1066638,utf16,4,12,6,code_literal,電車世界旅行,Trains
+1130,0x10482E,1067054,utf16,4,8,4,code_literal,ラーメン,Ramn
+1131,0x104852,1067090,utf16,4,16,8,code_literal,Totikun社,Totikun
+1132,0x1049C4,1067460,utf16,4,12,6,code_literal,新新宿宿物語,Shinju
+1133,0x1049EC,1067500,utf16,4,12,6,code_literal,日本ソフト社,NipSft
+1134,0x104B5A,1067866,utf16,4,14,7,code_literal,大学入学ゲーム,UniExam
+1135,0x104B84,1067908,utf16,4,10,5,code_literal,日本学力社,Learn
+1136,0x104CEE,1068270,utf16,4,12,6,code_literal,偽大統領暗殺,Prez!
+1137,0x104D16,1068310,utf16,4,10,5,code_literal,もくそん社,Moku
+1138,0x104E82,1068674,utf16,4,16,8,code_literal,白バイファイター,Cop Bike
+1139,0x10501C,1069084,utf16,4,8,4,code_literal,オグゾー,Ogzo
+1140,0x105040,1069120,utf16,4,6,3,code_literal,御免社,Gom
+1141,0x1051A8,1069480,utf16,4,10,5,code_literal,オグゾーⅡ,Ogzo2
+1142,0x1051CE,1069518,utf16,4,6,3,code_literal,御免社,Gom
+1143,0x105336,1069878,utf16,4,10,5,code_literal,オグゾーⅢ,Ogzo3
+1144,0x10535C,1069916,utf16,4,6,3,code_literal,御免社,Gom
+1145,0x1054C4,1070276,utf16,4,20,10,code_literal,ﾌｧｲﾅﾙ オグゾー,FinalOgzo
+1146,0x1054F4,1070324,utf16,4,6,3,code_literal,御免社,Gom
+1147,0x10565C,1070684,utf16,4,10,5,code_literal,クラマタン,Kuram
+1148,0x1057F6,1071094,utf16,4,12,6,code_literal,クラマタン２,Kuram2
+1149,0x105992,1071506,utf16,4,12,6,code_literal,麻薬捜査官Ａ,Narc A
+1150,0x105B2E,1071918,utf16,4,10,5,code_literal,アイスマン,IceMn
+1151,0x105CC2,1072322,utf16,4,14,7,code_literal,第２時世界対潜,WW2 Sub
+1152,0x105E5A,1072730,utf16,4,20,10,code_literal,ｱﾄﾗﾝﾀ五輪 96,Atlanta96
+1153,0x105FF8,1073144,utf16,4,22,11,code_literal,ﾊﾞﾙｾﾛﾅ五輪 92,Barcelona92
+1154,0x106198,1073560,utf16,4,12,6,code_literal,洞窟クエスト,CaveQ
+1155,0x10632C,1073964,utf16,4,14,7,code_literal,洞窟クエストⅡ,CaveQ2
+1156,0x1064C2,1074370,utf16,4,14,7,code_literal,洞窟クエストⅢ,CaveQ3
+1157,0x106658,1074776,utf16,4,14,7,code_literal,洞窟クエストⅣ,CaveQ4
+1158,0x1067EE,1075182,utf16,4,14,7,code_literal,洞窟クエストⅤ,CaveQ5
+1159,0x106B24,1076004,utf16,4,14,7,code_literal,ウルトラテニス,UltTenn
+1160,0x106CBA,1076410,utf16,4,12,6,code_literal,未確認飛行豚,FlyPig
+1161,0x106E4E,1076814,utf16,4,12,6,code_literal,The 真珠,Pearl
+1162,0x106FE8,1077224,utf16,4,10,5,code_literal,毛利元成伝,Mouri
+1163,0x107180,1077632,utf16,4,14,7,code_literal,毛利元成伝 ２,Mouri 2
+1164,0x10731C,1078044,utf16,4,8,4,code_literal,Ｒの電卓,Calc
+1165,0x1074B2,1078450,utf16,4,14,7,code_literal,毛利元成伝 ３,Mouri 3
+1166,0x10764E,1078862,utf16,4,10,5,code_literal,暗黒の電球,Bulb
+1167,0x107FFA,1081338,utf16,4,12,6,code_literal,Theサンバ,Samba
+1168,0x10819A,1081754,utf16,4,16,8,code_literal,スターチルドレン,StarKids
+1169,0x10833E,1082174,utf16,4,8,4,code_literal,オーロラ,Aura
+1170,0x1084DA,1082586,utf16,4,18,9,code_literal,Theジオフロント,Geofront
+1171,0x10882C,1083436,utf16,4,10,5,code_literal,第１環状線,Loop1
+1172,0x1089CA,1083850,utf16,4,10,5,code_literal,第２環状線,Loop2
+1173,0x108B68,1084264,utf16,4,16,8,code_literal,重量挙ファイター,Lifter
+1174,0x108B94,1084308,utf16,4,10,5,code_literal,もくそん社,Moku
+1175,0x109050,1085520,utf16,4,14,7,code_literal,鉄拳パンチ!!,Punch!!
+1176,0x1091EE,1085934,utf16,4,10,5,code_literal,空想格闘家,Fight
+1177,0x109380,1086336,utf16,4,12,6,code_literal,空想格闘家Ⅱ,Fight2
+1178,0x109514,1086740,utf16,4,12,6,code_literal,空想格闘家Ⅲ,Fight3
+1179,0x1099E6,1087974,utf16,4,8,4,code_literal,天界魔界,H&H
